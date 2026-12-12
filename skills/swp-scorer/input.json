@@ -1,0 +1,906 @@
+{
+ "epics": [
+  {
+   "key": "E1",
+   "title": "[Epic] Nền tảng, hạ tầng AWS Tokyo & bảo mật",
+   "number": 1
+  },
+  {
+   "key": "E2",
+   "title": "[Epic] Master & tham số có phiên bản",
+   "number": 2
+  },
+  {
+   "key": "E3",
+   "title": "[Epic] Kiểm hàng nhập (SCR-202)",
+   "number": 3
+  },
+  {
+   "key": "E4",
+   "title": "[Epic] Tồn kho, lô & phê duyệt 2 người (SCR-302/307/308/003)",
+   "number": 4
+  },
+  {
+   "key": "E5",
+   "title": "[Epic] Đơn hàng & phân bổ lô (SCR-403/404)",
+   "number": 5
+  },
+  {
+   "key": "E6",
+   "title": "[Epic] Picking & kiểm tra trước xuất (SCR-403 C/D = 502〜504)",
+   "number": 6
+  },
+  {
+   "key": "E7",
+   "title": "[Epic] Giao hàng, POD & PWA offline (SCR-601〜603)",
+   "number": 7
+  },
+  {
+   "key": "E8",
+   "title": "[Epic] ★ Lập tuyến & giới hạn giờ lái xe tải 2024 (SCR-701〜703)",
+   "number": 8
+  },
+  {
+   "key": "E9",
+   "title": "[Epic] Nhiệt độ, alarm & case HACCP (SCR-801〜803)",
+   "number": 9
+  },
+  {
+   "key": "E10",
+   "title": "[Epic] Kiểm thử hệ thống, hiệu năng & phát hành",
+   "number": 10
+  },
+  {
+   "key": "E11",
+   "title": "[Epic] Làm rõ yêu cầu (câu hỏi cho khách)",
+   "number": 11
+  }
+ ],
+ "items": [
+  {
+   "key": "1.1",
+   "parent": "E1",
+   "title": "Hạ tầng production AWS Tokyo",
+   "number": 12,
+   "spec": "ADR-001; G21",
+   "scope": 0,
+   "complexity": 0,
+   "star": false
+  },
+  {
+   "key": "1.1.1",
+   "parent": "1.1",
+   "title": "IaC: VPC, RDS PostgreSQL (ap-northeast-1), Secrets Manager",
+   "number": 13,
+   "spec": "ADR-001",
+   "scope": 2,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "1.1.2",
+   "parent": "1.1",
+   "title": "ECS Fargate + ALB + pipeline CI/CD (test → staging → prod)",
+   "number": 14,
+   "spec": "ADR-001/002",
+   "scope": 2,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "1.1.3",
+   "parent": "1.1",
+   "title": "Tách seed/reset demo khỏi migration production",
+   "number": 15,
+   "spec": "G18",
+   "scope": 1,
+   "complexity": 1,
+   "star": false
+  },
+  {
+   "key": "1.1.4",
+   "parent": "1.1",
+   "title": "Chuyển RLS từ auth.uid() sang current_setting('app.user_id')",
+   "number": 16,
+   "spec": "G21; ADR-006",
+   "scope": 2,
+   "complexity": 3,
+   "star": false,
+   "keep_reason": "Đổi toàn bộ policy RLS + hàm app_uid(); rủi ro cao nhưng khối lượng đã rõ (75 policy)."
+  },
+  {
+   "key": "1.2",
+   "parent": "E1",
+   "title": "Đăng nhập & phân quyền",
+   "number": 17,
+   "spec": "SCR-001; ADR-006; Role_Matrix",
+   "scope": 0,
+   "complexity": 0,
+   "star": false
+  },
+  {
+   "key": "1.2.1",
+   "parent": "1.2",
+   "title": "SSO OIDC + MFA với IdP khách, phiên & đăng xuất an toàn",
+   "number": 18,
+   "spec": "SCR-001; IF-IDP-01; CS-01, CS-14",
+   "scope": 3,
+   "complexity": 2,
+   "star": false,
+   "keep_reason": "IdP của khách hỗ trợ OIDC chuẩn (Q&A No.7); 8 SWP hợp lý."
+  },
+  {
+   "key": "1.2.2",
+   "parent": "1.2",
+   "title": "Nhiều vai trò/1 user: bảng user_roles, 8 vai trò, requireRole()",
+   "number": 19,
+   "spec": "G10; Role_Matrix",
+   "scope": 3,
+   "complexity": 2,
+   "star": false,
+   "keep_reason": "Bảng mới + sửa requireRole() + RLS: đúng mức Scope 3 × Complexity 2."
+  },
+  {
+   "key": "1.2.3",
+   "parent": "1.2",
+   "title": "RLS ghi theo ma trận quyền từng bảng",
+   "number": 20,
+   "spec": "G19",
+   "scope": 2,
+   "complexity": 3,
+   "star": false,
+   "keep_reason": "Khối lượng tính theo ma trận Role_Matrix đã có; không cần tách thêm."
+  },
+  {
+   "key": "1.3",
+   "parent": "E1",
+   "title": "Khung dùng chung: idempotency, audit, file, mã chứng từ, UI chung",
+   "number": 21,
+   "spec": "ADR-007, ADR-010; CS-05/06/15〜21",
+   "scope": 0,
+   "complexity": 0,
+   "star": false
+  },
+  {
+   "key": "1.3.1",
+   "parent": "1.3",
+   "title": "Idempotency chung: cột request_id/client_uuid + UNIQUE",
+   "number": 22,
+   "spec": "ADR-007; G02",
+   "scope": 2,
+   "complexity": 3,
+   "star": false,
+   "keep_reason": "Đồng thời + unique index: Complexity 3 đúng."
+  },
+  {
+   "key": "1.3.2",
+   "parent": "1.3",
+   "title": "Audit append-only + device_id, IP, đăng ký thiết bị HT",
+   "number": 23,
+   "spec": "ADR-010; G15, G16",
+   "scope": 2,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "1.3.3",
+   "parent": "1.3",
+   "title": "Sequence cho mã ORD-/APT- thay max()+1",
+   "number": 24,
+   "spec": "G12, G13",
+   "scope": 1,
+   "complexity": 1,
+   "star": false
+  },
+  {
+   "key": "1.3.4",
+   "parent": "1.3",
+   "title": "Lưu file bằng chứng lên S3 (presigned URL) + bảng files (hash)",
+   "number": 25,
+   "spec": "G08",
+   "scope": 2,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "1.3.5",
+   "parent": "1.3",
+   "title": "Component UI chung CS-15〜21 (loading, empty, chống gửi trùng, lỗi mạng, xác nhận)",
+   "number": 26,
+   "spec": "Common_Spec CS-15〜21",
+   "scope": 2,
+   "complexity": 1,
+   "star": false,
+   "review": {
+    "swp": 3,
+    "reason": "7 trạng thái dùng cho cả 13 màn hình, cần Storybook + review UX; Complexity 1 là thấp."
+   }
+  },
+  {
+   "key": "2.1",
+   "parent": "E2",
+   "title": "Bảng & API chính sách nhiệt độ theo version, chọn theo ngày hiệu lực",
+   "number": 27,
+   "spec": "BR-TEMP-01; ADR-003",
+   "scope": 2,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "2.2",
+   "parent": "E2",
+   "title": "Áp dụng master SKU theo effective_from (không áp ngay khi duyệt)",
+   "number": 28,
+   "spec": "G09",
+   "scope": 2,
+   "complexity": 3,
+   "star": false,
+   "keep_reason": "Mọi chỗ đọc SKU phải chọn version theo ngày: xuyên module, giữ 8."
+  },
+  {
+   "key": "3.1",
+   "parent": "E3",
+   "title": "API kiểm hàng INB-4 trong 1 transaction (kiểm hàng → lô → sự kiện)",
+   "number": 29,
+   "spec": "SCR-202; G20; BR-INB",
+   "scope": 2,
+   "complexity": 3,
+   "star": false,
+   "keep_reason": "Function DB nhiều bước + rollback; giữ 8."
+  },
+  {
+   "key": "3.2",
+   "parent": "E3",
+   "title": "Quy tắc P0 + truy xuất gạo/bò (BR-INB-01〜05)",
+   "number": 30,
+   "spec": "BR-INB-01〜05; M_28〜M_30",
+   "scope": 1,
+   "complexity": 2,
+   "star": false,
+   "review": {
+    "swp": 3,
+    "reason": "5 nhóm quy tắc P0 + 2 luồng truy xuất (gạo/bò) + 3 message riêng — nhiều ca test hơn mức 2 SWP."
+   }
+  },
+  {
+   "key": "3.3",
+   "parent": "E3",
+   "title": "Tự cách ly khi lệch nhiệt/dải nhiệt/bao bì + tạo alarm & case",
+   "number": 31,
+   "spec": "BR-INB-06; BR-TEMP-01",
+   "scope": 2,
+   "complexity": 3,
+   "star": false,
+   "keep_reason": "Tạo 3 loại bản ghi (lô cách ly, alarm, case) trong 1 nghiệp vụ; giữ 8."
+  },
+  {
+   "key": "3.4",
+   "parent": "E3",
+   "title": "UI HT SCR-202 (A〜E, hiển thị theo trace_lane, nút cố định đáy)",
+   "number": 32,
+   "spec": "SCR-202; CS-10",
+   "scope": 2,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "3.5",
+   "parent": "E3",
+   "title": "Bắt buộc nhà cung cấp khi kiểm hàng không có lịch nhập",
+   "number": 33,
+   "spec": "G17",
+   "scope": 1,
+   "complexity": 1,
+   "star": false
+  },
+  {
+   "key": "4.1",
+   "parent": "E4",
+   "title": "inventory_units: tồn theo lô × vị trí",
+   "number": 34,
+   "spec": "G01; ADR-004",
+   "scope": 0,
+   "complexity": 0,
+   "star": false
+  },
+  {
+   "key": "4.1.1",
+   "parent": "4.1",
+   "title": "Migration bảng inventory_units + backfill từ lots",
+   "number": 35,
+   "spec": "G01",
+   "scope": 2,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "4.1.2",
+   "parent": "4.1",
+   "title": "Đổi API đọc/ghi tồn & allocate/ship sang inventory_units",
+   "number": 36,
+   "spec": "G01; ADR-005",
+   "scope": 2,
+   "complexity": 3,
+   "star": false,
+   "keep_reason": "Ảnh hưởng allocate/ship; giữ 8, đã tách migration (#35) riêng."
+  },
+  {
+   "key": "4.2",
+   "parent": "E4",
+   "title": "SCR-302 di chuyển tồn trên HT (UI + API INV-4)",
+   "number": 37,
+   "spec": "SCR-302; BR-LOC-01",
+   "scope": 2,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "4.3",
+   "parent": "E4",
+   "title": "SCR-307/308 chi tiết lô + đổi trạng thái theo state machine",
+   "number": 38,
+   "spec": "SCR-307_308; BR-LOT",
+   "scope": 2,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "4.4",
+   "parent": "E4",
+   "title": "Phê duyệt 2 người",
+   "number": 39,
+   "spec": "SCR-003; BR-APPR",
+   "scope": 0,
+   "complexity": 0,
+   "star": false
+  },
+  {
+   "key": "4.4.1",
+   "parent": "4.4",
+   "title": "SCR-003 danh sách + duyệt/từ chối",
+   "number": 40,
+   "spec": "SCR-003",
+   "scope": 2,
+   "complexity": 1,
+   "star": false
+  },
+  {
+   "key": "4.4.2",
+   "parent": "4.4",
+   "title": "Ràng buộc no_self_approval + ref_type kiểm tra tồn tại",
+   "number": 41,
+   "spec": "BR-APPR; G06",
+   "scope": 1,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "4.4.3",
+   "parent": "4.4",
+   "title": "Thực thi hành động sau duyệt trong transaction (release/scrap/SKU)",
+   "number": 42,
+   "spec": "BR-APPR; G20",
+   "scope": 2,
+   "complexity": 3,
+   "star": false,
+   "keep_reason": "3 loại hành động sau duyệt, transaction + 409; giữ 8."
+  },
+  {
+   "key": "5.1",
+   "parent": "E5",
+   "title": "Rule engine phân bổ 6 bước (lib/rules/allocation)",
+   "number": 43,
+   "spec": "BR-ALLOC",
+   "scope": 0,
+   "complexity": 0,
+   "star": false
+  },
+  {
+   "key": "5.1.1",
+   "parent": "5.1",
+   "title": "Bước ①〜③: hạn tiêu thụ, dải nhiệt, cách ly/giữ",
+   "number": 44,
+   "spec": "BR-ALLOC ①〜③",
+   "scope": 1,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "5.1.2",
+   "parent": "5.1",
+   "title": "Bước ④: hạn giao 1/3・1/2・LABEL_DATE_ONLY theo hợp đồng",
+   "number": 45,
+   "spec": "BR-ALLOC ④",
+   "scope": 1,
+   "complexity": 3,
+   "star": false
+  },
+  {
+   "key": "5.1.3",
+   "parent": "5.1",
+   "title": "Bước ⑤: 日付逆転 so với lần nhận gần nhất của đúng khách × SKU",
+   "number": 46,
+   "spec": "BR-ALLOC ⑤",
+   "scope": 1,
+   "complexity": 3,
+   "star": false
+  },
+  {
+   "key": "5.1.4",
+   "parent": "5.1",
+   "title": "Bước ⑥: FEFO/FIFO + chia nhiều lô",
+   "number": 47,
+   "spec": "BR-ALLOC ⑥",
+   "scope": 1,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "5.2",
+   "parent": "E5",
+   "title": "allocate_line() nguyên tử + test đồng thời",
+   "number": 48,
+   "spec": "ADR-005",
+   "scope": 2,
+   "complexity": 3,
+   "star": false,
+   "keep_reason": "Đã có bản prototype chạy được; 8 SWP gồm test đồng thời."
+  },
+  {
+   "key": "5.3",
+   "parent": "E5",
+   "title": "Lưu bằng chứng phán định + lịch sử (allocation_decisions)",
+   "number": 49,
+   "spec": "US-10",
+   "scope": 2,
+   "complexity": 1,
+   "star": false
+  },
+  {
+   "key": "5.4",
+   "parent": "E5",
+   "title": "UI SCR-403 A/B (bảng phán định 6 cột, lịch sử)",
+   "number": 50,
+   "spec": "SCR-403",
+   "scope": 2,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "5.5",
+   "parent": "E5",
+   "title": "SCR-404 hàng đợi REVIEW + xác nhận quy tắc hạn giao (audit)",
+   "number": 51,
+   "spec": "SCR-404",
+   "scope": 2,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "6.1",
+   "parent": "E6",
+   "title": "Đối chiếu scan picking (ORD-5) + UI phần C",
+   "number": 52,
+   "spec": "SCR-403 C; BR-SHIP-01〜04",
+   "scope": 2,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "6.2",
+   "parent": "E6",
+   "title": "Kiểm tra trước xuất + ship_order() (ORD-6) + UI phần D",
+   "number": 53,
+   "spec": "SCR-403 D; BR-SHIP-05/06",
+   "scope": 2,
+   "complexity": 3,
+   "star": false,
+   "keep_reason": "ship_order() đã có ở prototype; phần mới là UI + alarm PRESHIP; giữ 8."
+  },
+  {
+   "key": "7.1",
+   "parent": "E7",
+   "title": "Lịch trình tài xế SCR-601 (chỉ tuyến đã publish)",
+   "number": 54,
+   "spec": "SCR-602_603 B; BR-HOS publish",
+   "scope": 2,
+   "complexity": 1,
+   "star": false
+  },
+  {
+   "key": "7.2",
+   "parent": "E7",
+   "title": "POD theo điều kiện hợp đồng + pod_requirements có version",
+   "number": 55,
+   "spec": "BR-POD-01/02; G07, G14",
+   "scope": 2,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "7.3",
+   "parent": "E7",
+   "title": "PWA offline",
+   "number": 56,
+   "spec": "ADR-008; BR-POD-03/04",
+   "scope": 0,
+   "complexity": 0,
+   "star": false
+  },
+  {
+   "key": "7.3.1",
+   "parent": "7.3",
+   "title": "Hàng đợi IndexedDB mã hóa, hạn 8 giờ, hiển thị thời gian còn lại",
+   "number": 57,
+   "spec": "ADR-008; SCR-603",
+   "scope": 2,
+   "complexity": 3,
+   "star": false,
+   "keep_reason": "Mã hóa IndexedDB + TTL + UI thời gian còn lại; giữ 8."
+  },
+  {
+   "key": "7.3.2",
+   "parent": "7.3",
+   "title": "Đồng bộ lại idempotent (client_uuid) + xử lý xung đột",
+   "number": 58,
+   "spec": "ADR-007/008",
+   "scope": 2,
+   "complexity": 3,
+   "star": false,
+   "keep_reason": "Xung đột khi đồng bộ là phần khó nhất ADR-008; giữ 8."
+  },
+  {
+   "key": "7.4",
+   "parent": "E7",
+   "title": "Chụp ảnh / ký nhận POD lưu S3",
+   "number": 59,
+   "spec": "G08; BR-POD",
+   "scope": 2,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "8.1",
+   "parent": "E8",
+   "title": "★ Tham số giờ lái có version (driver_rule_versions) + đối chiếu văn bản luật",
+   "number": 60,
+   "spec": "ADR-003/009; BR-HOS tham số",
+   "scope": 0,
+   "complexity": 0,
+   "star": true
+  },
+  {
+   "key": "8.1.1",
+   "parent": "8.1",
+   "title": "★ Bảng driver_rule_versions v1 (đủ tham số 2024) + seed",
+   "number": 61,
+   "spec": "BR-HOS",
+   "scope": 1,
+   "complexity": 2,
+   "star": true,
+   "keep_reason": "Chỉ thêm cột tham số + seed; 2 SWP đủ."
+  },
+  {
+   "key": "8.1.2",
+   "parent": "8.1",
+   "title": "★ Đối chiếu tham số với văn bản 改善基準告示 2024, BrSE + khách xác nhận",
+   "number": 62,
+   "spec": "OPS-LAW-01; R-17",
+   "scope": 1,
+   "complexity": 2,
+   "star": true,
+   "keep_reason": "Việc đối chiếu văn bản, không code; 2 SWP (6h) khớp thời gian họp + biên bản."
+  },
+  {
+   "key": "8.2",
+   "parent": "E8",
+   "title": "★ Engine kiểm tra giờ lái (lib/rules/hos) — mỗi quy tắc 1 sub-issue",
+   "number": 63,
+   "spec": "BR-HOS; G04",
+   "scope": 0,
+   "complexity": 0,
+   "star": true
+  },
+  {
+   "key": "8.2.1",
+   "parent": "8.2",
+   "title": "★ Phân loại đoạn DRIVE / WORK(荷役・荷待ち) / BREAK — 荷役 không tính nghỉ",
+   "number": 64,
+   "spec": "BR-HOS thuật toán",
+   "scope": 1,
+   "complexity": 2,
+   "star": true,
+   "keep_reason": "Đã có ở prototype, chỉ tách hàm + test; giữ 2."
+  },
+  {
+   "key": "8.2.2",
+   "parent": "8.2",
+   "title": "★ Lái liên tục ≤4h; nghỉ ≥30' gộp đoạn ≥10'; ngắt <10' không quá 2 lần liên tiếp",
+   "number": 65,
+   "spec": "BR-HOS; PREMISE S-02",
+   "scope": 1,
+   "complexity": 3,
+   "star": true,
+   "review": {
+    "swp": 5,
+    "reason": "Thêm quy tắc 'ngắt <10' không quá 2 lần liên tiếp' phát hiện khi break → nhiều biến hơn skill thấy trong tiêu đề cũ."
+   }
+  },
+  {
+   "key": "8.2.3",
+   "parent": "8.2",
+   "title": "★ Ràng buộc ngày 13h (tối đa 15h) + vượt 14h tối đa 2 lần/tuần",
+   "number": 66,
+   "spec": "BR-HOS; PREMISE S-01",
+   "scope": 2,
+   "complexity": 3,
+   "star": true,
+   "keep_reason": "Cần dữ liệu 7 ngày + đếm số lần >14h/tuần; giữ 8."
+  },
+  {
+   "key": "8.2.4",
+   "parent": "8.2",
+   "title": "★ Nghỉ giữa ca 11h cơ bản, không dưới 9h",
+   "number": 67,
+   "spec": "BR-HOS",
+   "scope": 1,
+   "complexity": 3,
+   "star": true,
+   "keep_reason": "Một khoảng cách giữa 2 ca; logic đơn nhưng phụ thuộc work_records; giữ 3."
+  },
+  {
+   "key": "8.2.5",
+   "parent": "8.2",
+   "title": "★ Lái trung bình 2 ngày ≤9h (xét cả cặp trước và sau ngày đích)",
+   "number": 68,
+   "spec": "BR-HOS; PREMISE S-03",
+   "scope": 2,
+   "complexity": 3,
+   "star": true,
+   "keep_reason": "Phải xét cả 2 cặp ngày (trước/sau) — PL xác nhận 8 là đúng."
+  },
+  {
+   "key": "8.2.6",
+   "parent": "8.2",
+   "title": "★ Lái trung bình 2 tuần ≤44h/tuần",
+   "number": 69,
+   "spec": "BR-HOS; G04",
+   "scope": 2,
+   "complexity": 3,
+   "star": true,
+   "keep_reason": "Khung 2 tuần cố định + dữ liệu thực tế; giữ 8."
+  },
+  {
+   "key": "8.2.7",
+   "parent": "8.2",
+   "title": "★ Ràng buộc tháng 284h / năm 3,300h (+ thỏa thuận 310h/3,400h, ≤6 tháng, không quá 3 tháng liên tiếp)",
+   "number": 70,
+   "spec": "BR-HOS; G04; PREMISE S-04",
+   "scope": 2,
+   "complexity": 3,
+   "star": true,
+   "keep_reason": "Cộng dồn tháng/năm + điều kiện 6 tháng / 3 tháng liên tiếp; giữ 8."
+  },
+  {
+   "key": "8.2.8",
+   "parent": "8.2",
+   "title": "★ Bộ test biên giờ lái (fixture) cho toàn bộ quy tắc",
+   "number": 71,
+   "spec": "BR-HOS; test SCR-701",
+   "scope": 2,
+   "complexity": 2,
+   "star": true,
+   "keep_reason": "≥40 ca biên nhưng là dữ liệu bảng; giữ 5."
+  },
+  {
+   "key": "8.3",
+   "parent": "E8",
+   "title": "★ Giờ làm thực tế (work_records)",
+   "number": 72,
+   "spec": "G03; IF-TACHO-01",
+   "scope": 0,
+   "complexity": 0,
+   "star": true
+  },
+  {
+   "key": "8.3.1",
+   "parent": "8.3",
+   "title": "★ Bảng work_records + import dữ liệu digital tacho",
+   "number": 73,
+   "spec": "G03; IF-TACHO-01",
+   "scope": 2,
+   "complexity": 3,
+   "star": true,
+   "keep_reason": "Chưa có mẫu file tacho → rủi ro, nhưng điểm theo phạm vi đã biết; giữ 8 và theo dõi ở rủi ro."
+  },
+  {
+   "key": "8.3.2",
+   "parent": "8.3",
+   "title": "★ Nhập/sửa giờ làm thủ công có lý do + audit",
+   "number": 74,
+   "spec": "G03; ADR-010",
+   "scope": 2,
+   "complexity": 2,
+   "star": true,
+   "keep_reason": "Form + audit; giữ 5."
+  },
+  {
+   "key": "8.4",
+   "parent": "E8",
+   "title": "★ Màn hình lập tuyến",
+   "number": 75,
+   "spec": "SCR-701, SCR-702_703",
+   "scope": 0,
+   "complexity": 0,
+   "star": true
+  },
+  {
+   "key": "8.4.1",
+   "parent": "8.4",
+   "title": "★ SCR-701 bảng timeline tuyến + tô vùng vi phạm",
+   "number": 76,
+   "spec": "SCR-701",
+   "scope": 2,
+   "complexity": 2,
+   "star": true,
+   "review": {
+    "swp": 8,
+    "reason": "Timeline vẽ đoạn + chồng vùng vi phạm + tooltip: phần UI phức tạp nhất dự án, không phải bảng thường."
+   }
+  },
+  {
+   "key": "8.4.2",
+   "parent": "8.4",
+   "title": "★ SCR-702 chi tiết vi phạm + chèn nghỉ / dời giờ + kiểm tra lại",
+   "number": 77,
+   "spec": "SCR-702_703 A〜C",
+   "scope": 2,
+   "complexity": 2,
+   "star": true,
+   "keep_reason": "Chèn nghỉ/dời giờ gọi lại engine có sẵn; giữ 5."
+  },
+  {
+   "key": "8.4.3",
+   "parent": "8.4",
+   "title": "★ SCR-703 publish có version, khóa khi vi phạm, lý do khi publish lại",
+   "number": 78,
+   "spec": "SCR-702_703 C/D; US-15 AC2",
+   "scope": 2,
+   "complexity": 2,
+   "star": true,
+   "keep_reason": "Logic publish đã có ở prototype; giữ 5."
+  },
+  {
+   "key": "9.1",
+   "parent": "E9",
+   "title": "Import CSV logger + SHA-256 chống nhập trùng (TMP-1)",
+   "number": 79,
+   "spec": "SCR-801; BR-TEMP-05",
+   "scope": 2,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "9.2",
+   "parent": "E9",
+   "title": "Gom alarm + so ngưỡng theo version chính sách",
+   "number": 80,
+   "spec": "BR-TEMP-02",
+   "scope": 1,
+   "complexity": 3,
+   "star": false
+  },
+  {
+   "key": "9.3",
+   "parent": "E9",
+   "title": "SCR-802 hàng đợi alarm + SLA 15 phút",
+   "number": 81,
+   "spec": "SCR-802; BR-TEMP-03",
+   "scope": 2,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "9.4",
+   "parent": "E9",
+   "title": "SCR-803 case sai lệch + cách ly lô bị ảnh hưởng + đóng case",
+   "number": 82,
+   "spec": "SCR-803; BR-TEMP-04",
+   "scope": 2,
+   "complexity": 3,
+   "star": false,
+   "keep_reason": "Case + cách ly lô theo thiết bị; giữ 8."
+  },
+  {
+   "key": "9.5",
+   "parent": "E9",
+   "title": "Gán thiết bị ↔ vị trí có hiệu lực (device_assignments)",
+   "number": 83,
+   "spec": "G05",
+   "scope": 2,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "10.1",
+   "parent": "E10",
+   "title": "Index theo database-design §6 + test tải 80 user (p95 đọc ≤2s, ghi ≤3s)",
+   "number": 84,
+   "spec": "NFR-PERF-01; G22",
+   "scope": 2,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "10.2",
+   "parent": "E10",
+   "title": "E2E kịch bản chính (nhập → phân bổ → xuất → POD; nhiệt độ; tuyến)",
+   "number": 85,
+   "spec": "07_traceability",
+   "scope": 3,
+   "complexity": 2,
+   "star": false,
+   "keep_reason": "3 luồng E2E; giữ 8."
+  },
+  {
+   "key": "10.3",
+   "parent": "E10",
+   "title": "Kiểm tra quyền & RLS theo Role_Matrix (8 vai trò × màn hình/API)",
+   "number": 86,
+   "spec": "Role_Matrix; G19",
+   "scope": 2,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "11.1",
+   "parent": "E11",
+   "title": "Làm rõ: ngưỡng 常温 / 冷凍 chính thức (QA-L4-01)",
+   "number": 87,
+   "spec": "PREMISE LAB-4 QA-L4-01",
+   "scope": 1,
+   "complexity": 1,
+   "star": false
+  },
+  {
+   "key": "11.2",
+   "parent": "E11",
+   "title": "Làm rõ: định dạng xuất dữ liệu digital tacho (QA-L4-04)",
+   "number": 88,
+   "spec": "QA-L4-04; IF-TACHO-01",
+   "scope": 1,
+   "complexity": 1,
+   "star": false
+  },
+  {
+   "key": "11.3",
+   "parent": "E11",
+   "title": "Làm rõ: có thỏa thuận lao động (労使協定) cho phép 310h/3,400h không",
+   "number": 89,
+   "spec": "BR-HOS; PREMISE S-04",
+   "scope": 1,
+   "complexity": 1,
+   "star": false
+  },
+  {
+   "key": "11.4",
+   "parent": "E11",
+   "title": "Làm rõ: xử lý 予期し得ない事象 (loại trừ khỏi giờ ràng buộc) — SCR-704 chưa có detail design",
+   "number": 90,
+   "spec": "SCR-704; BR-HOS",
+   "scope": 1,
+   "complexity": 2,
+   "star": false
+  },
+  {
+   "key": "11.5",
+   "parent": "E11",
+   "title": "Làm rõ: quy trình dự phòng khi hàng đợi POD quá 8 giờ",
+   "number": 91,
+   "spec": "ADR-008; M_45",
+   "scope": 1,
+   "complexity": 1,
+   "star": false
+  }
+ ]
+}

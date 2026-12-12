@@ -1,0 +1,1952 @@
+{
+ "project_title": "Cold-chain WMS (Product B) — LAB-5 backlog",
+ "project_desc": "Backlog break từ detail design LAB-4 · SWP đã review · Sprint 1 giả lập (2026-11-30 → 2026-12-11)",
+ "project_readme": "Backlog LAB-5 (Product B — kho lạnh 3 dải nhiệt). Epic → Issue → Sub-issue. Field: SWP (đã review), Giờ ước lượng, Phụ trách (giả định), Iteration. ★ = chịu ràng buộc giờ lái xe tải 2024. Tài liệu: xem repo liên kết.",
+ "labels": [
+  [
+   "epic",
+   "5319e7",
+   "Epic"
+  ],
+  [
+   "story",
+   "1d76db",
+   "Issue cấp story"
+  ],
+  [
+   "task",
+   "0e8a16",
+   "Sub-issue / task"
+  ],
+  [
+   "★ giờ-lái-2024",
+   "d93f0b",
+   "Chịu ràng buộc giới hạn giờ lái xe tải 2024"
+  ],
+  [
+   "clarification",
+   "fbca04",
+   "Làm rõ yêu cầu với khách"
+  ],
+  [
+   "blocked",
+   "b60205",
+   "Đang bị chặn"
+  ]
+ ],
+ "fields": [
+  [
+   "SWP (đã review)",
+   "NUMBER",
+   null
+  ],
+  [
+   "Giờ ước lượng",
+   "NUMBER",
+   null
+  ],
+  [
+   "Phụ trách (giả định)",
+   "SINGLE_SELECT",
+   [
+    "PL",
+    "BrSE",
+    "BE-1",
+    "BE-2",
+    "BE-3",
+    "FE-1",
+    "QA-1"
+   ]
+  ],
+  [
+   "Loại",
+   "SINGLE_SELECT",
+   [
+    "Epic",
+    "Issue",
+    "Sub-issue"
+   ]
+  ],
+  [
+   "Ràng buộc đặc thù",
+   "SINGLE_SELECT",
+   [
+    "★ Giờ lái 2024",
+    "—"
+   ]
+  ],
+  [
+   "Epic",
+   "SINGLE_SELECT",
+   [
+    "E1 Nền tảng",
+    "E2 Master",
+    "E3 Kiểm hàng",
+    "E4 Tồn kho & duyệt",
+    "E5 Phân bổ",
+    "E6 Picking & xuất",
+    "E7 POD",
+    "E8 ★ Giờ lái 2024",
+    "E9 Nhiệt độ",
+    "E10 Kiểm thử",
+    "E11 Làm rõ"
+   ]
+  ]
+ ],
+ "sprints": [
+  [
+   "Sprint 1",
+   "2026-11-30"
+  ],
+  [
+   "Sprint 2",
+   "2026-12-14"
+  ],
+  [
+   "Sprint 3",
+   "2027-01-04"
+  ],
+  [
+   "Sprint 4",
+   "2027-01-18"
+  ],
+  [
+   "Sprint 5",
+   "2027-02-01"
+  ],
+  [
+   "Sprint 6",
+   "2027-02-15"
+  ]
+ ],
+ "epics": [
+  {
+   "key": "E1",
+   "title": "[Epic] Nền tảng, hạ tầng AWS Tokyo & bảo mật",
+   "number": 1,
+   "swp": 65,
+   "hours": 210,
+   "who": "PL",
+   "kind": "Epic",
+   "constraint": "—",
+   "epic_name": "E1 Nền tảng",
+   "status": "In Progress",
+   "body": "**Spec LAB-4:** 01_architecture; ADR-001/002/006/007/010; G02,G08,G10,G12,G13,G15,G16,G18,G19,G21\n\nIssue con được gắn dưới dạng sub-issue.\n\nTổng: **65 SWP / 210 giờ** (cộng từ issue lá).\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "epic"
+   ],
+   "sprint_name": "",
+   "parent": null
+  },
+  {
+   "key": "E2",
+   "title": "[Epic] Master & tham số có phiên bản",
+   "number": 2,
+   "swp": 13,
+   "hours": 42,
+   "who": "PL",
+   "kind": "Epic",
+   "constraint": "—",
+   "epic_name": "E2 Master",
+   "status": "In Progress",
+   "body": "**Spec LAB-4:** ADR-003; BR-TEMP-01; G09\n\nIssue con được gắn dưới dạng sub-issue.\n\nTổng: **13 SWP / 42 giờ** (cộng từ issue lá).\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "epic"
+   ],
+   "sprint_name": "",
+   "parent": null
+  },
+  {
+   "key": "E3",
+   "title": "[Epic] Kiểm hàng nhập (SCR-202)",
+   "number": 3,
+   "swp": 25,
+   "hours": 81,
+   "who": "PL",
+   "kind": "Epic",
+   "constraint": "—",
+   "epic_name": "E3 Kiểm hàng",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-202; BR-INB; US-01〜03; G17,G20\n\nIssue con được gắn dưới dạng sub-issue.\n\nTổng: **25 SWP / 81 giờ** (cộng từ issue lá).\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "epic"
+   ],
+   "sprint_name": "",
+   "parent": null
+  },
+  {
+   "key": "E4",
+   "title": "[Epic] Tồn kho, lô & phê duyệt 2 người (SCR-302/307/308/003)",
+   "number": 4,
+   "swp": 35,
+   "hours": 112,
+   "who": "PL",
+   "kind": "Epic",
+   "constraint": "—",
+   "epic_name": "E4 Tồn kho & duyệt",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-302, SCR-307_308, SCR-003; BR-LOT, BR-APPR; G01,G06\n\nIssue con được gắn dưới dạng sub-issue.\n\nTổng: **35 SWP / 112 giờ** (cộng từ issue lá).\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "epic"
+   ],
+   "sprint_name": "",
+   "parent": null
+  },
+  {
+   "key": "E5",
+   "title": "[Epic] Đơn hàng & phân bổ lô (SCR-403/404)",
+   "number": 5,
+   "swp": 30,
+   "hours": 96,
+   "who": "PL",
+   "kind": "Epic",
+   "constraint": "—",
+   "epic_name": "E5 Phân bổ",
+   "status": "In Progress",
+   "body": "**Spec LAB-4:** SCR-403, SCR-404; BR-ALLOC; ADR-005; US-06〜10\n\nIssue con được gắn dưới dạng sub-issue.\n\nTổng: **30 SWP / 96 giờ** (cộng từ issue lá).\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "epic"
+   ],
+   "sprint_name": "",
+   "parent": null
+  },
+  {
+   "key": "E6",
+   "title": "[Epic] Picking & kiểm tra trước xuất (SCR-403 C/D = 502〜504)",
+   "number": 6,
+   "swp": 13,
+   "hours": 42,
+   "who": "PL",
+   "kind": "Epic",
+   "constraint": "—",
+   "epic_name": "E6 Picking & xuất",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-403 C・D; BR-SHIP; US-11, US-12\n\nIssue con được gắn dưới dạng sub-issue.\n\nTổng: **13 SWP / 42 giờ** (cộng từ issue lá).\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "epic"
+   ],
+   "sprint_name": "",
+   "parent": null
+  },
+  {
+   "key": "E7",
+   "title": "[Epic] Giao hàng, POD & PWA offline (SCR-601〜603)",
+   "number": 7,
+   "swp": 28,
+   "hours": 90,
+   "who": "PL",
+   "kind": "Epic",
+   "constraint": "—",
+   "epic_name": "E7 POD",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-602_603; BR-POD; ADR-008; G07,G14\n\nIssue con được gắn dưới dạng sub-issue.\n\nTổng: **28 SWP / 90 giờ** (cộng từ issue lá).\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "epic"
+   ],
+   "sprint_name": "",
+   "parent": null
+  },
+  {
+   "key": "E8",
+   "title": "[Epic] ★ Lập tuyến & giới hạn giờ lái xe tải 2024 (SCR-701〜703)",
+   "number": 8,
+   "swp": 82,
+   "hours": 264,
+   "who": "PL",
+   "kind": "Epic",
+   "constraint": "★ Giờ lái 2024",
+   "epic_name": "E8 ★ Giờ lái 2024",
+   "status": "In Progress",
+   "body": "**Spec LAB-4:** SCR-701, SCR-702_703; BR-HOS; ADR-009; G03,G04; US-15\n\n> Ràng buộc đặc thù Product B — 改善基準告示 (áp dụng 4/2024)\n\nIssue con được gắn dưới dạng sub-issue.\n\nTổng: **82 SWP / 264 giờ** (cộng từ issue lá).\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "epic",
+    "★ giờ-lái-2024"
+   ],
+   "sprint_name": "",
+   "parent": null
+  },
+  {
+   "key": "E9",
+   "title": "[Epic] Nhiệt độ, alarm & case HACCP (SCR-801〜803)",
+   "number": 9,
+   "swp": 26,
+   "hours": 84,
+   "who": "PL",
+   "kind": "Epic",
+   "constraint": "—",
+   "epic_name": "E9 Nhiệt độ",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-801, SCR-802, SCR-803; BR-TEMP; ADR-011; G05\n\nIssue con được gắn dưới dạng sub-issue.\n\nTổng: **26 SWP / 84 giờ** (cộng từ issue lá).\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "epic"
+   ],
+   "sprint_name": "",
+   "parent": null
+  },
+  {
+   "key": "E10",
+   "title": "[Epic] Kiểm thử hệ thống, hiệu năng & phát hành",
+   "number": 10,
+   "swp": 18,
+   "hours": 58,
+   "who": "PL",
+   "kind": "Epic",
+   "constraint": "—",
+   "epic_name": "E10 Kiểm thử",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** NFR-PERF-01; G22; Common_Spec\n\nIssue con được gắn dưới dạng sub-issue.\n\nTổng: **18 SWP / 58 giờ** (cộng từ issue lá).\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "epic"
+   ],
+   "sprint_name": "",
+   "parent": null
+  },
+  {
+   "key": "E11",
+   "title": "[Epic] Làm rõ yêu cầu (câu hỏi cho khách)",
+   "number": 11,
+   "swp": 6,
+   "hours": 18,
+   "who": "PL",
+   "kind": "Epic",
+   "constraint": "—",
+   "epic_name": "E11 Làm rõ",
+   "status": "In Progress",
+   "body": "**Spec LAB-4:** PREMISE.md (LAB-4) §4; task-breakdown §4\n\n> Issue làm rõ, không phải code\n\nIssue con được gắn dưới dạng sub-issue.\n\nTổng: **6 SWP / 18 giờ** (cộng từ issue lá).\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "epic",
+    "clarification"
+   ],
+   "sprint_name": "",
+   "parent": null
+  }
+ ],
+ "items": [
+  {
+   "key": "1.1",
+   "parent": "E1",
+   "title": "Hạ tầng production AWS Tokyo",
+   "number": 12,
+   "swp": 19,
+   "hours": 61,
+   "who": "BE-2",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E1 Nền tảng",
+   "status": "In Progress",
+   "body": "**Spec LAB-4:** ADR-001; G21\n\n**Mô tả / Xong khi:** Gom các việc dựng môi trường production ở Nhật.\n\nIssue cha — tổng **19 SWP / 61 giờ** từ sub-issue.\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** —\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "",
+   "scope": 0,
+   "complexity": 0
+  },
+  {
+   "key": "1.1.1",
+   "parent": "1.1",
+   "title": "IaC: VPC, RDS PostgreSQL (ap-northeast-1), Secrets Manager",
+   "number": 13,
+   "swp": 5,
+   "hours": 16,
+   "who": "BE-2",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E1 Nền tảng",
+   "status": "Done",
+   "body": "**Spec LAB-4:** ADR-001\n\n**Mô tả / Xong khi:** Terraform tạo VPC 2 AZ, RDS Multi-AZ, secret DB. Xong = `terraform apply` ở staging, tài liệu biến môi trường.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** Sprint 1\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 1",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "1.1.2",
+   "parent": "1.1",
+   "title": "ECS Fargate + ALB + pipeline CI/CD (test → staging → prod)",
+   "number": 14,
+   "swp": 5,
+   "hours": 16,
+   "who": "BE-2",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E1 Nền tảng",
+   "status": "In Review",
+   "body": "**Spec LAB-4:** ADR-001/002\n\n**Mô tả / Xong khi:** GitHub Actions: lint, unit test, build image, deploy staging tự động, prod bằng tay có phê duyệt.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** Sprint 1\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 1",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "1.1.3",
+   "parent": "1.1",
+   "title": "Tách seed/reset demo khỏi migration production",
+   "number": 15,
+   "swp": 1,
+   "hours": 3,
+   "who": "BE-2",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E1 Nền tảng",
+   "status": "Done",
+   "body": "**Spec LAB-4:** G18\n\n**Mô tả / Xong khi:** seed.sql/demo_users.sql chỉ chạy ở môi trường demo; pipeline prod không chứa TRUNCATE.\n\n**Ước lượng:** Scope 1 × Complexity 1 → skill 1 SWP → **chốt 1 SWP / 3 giờ**\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** Sprint 1\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 1",
+   "scope": 1,
+   "complexity": 1
+  },
+  {
+   "key": "1.1.4",
+   "parent": "1.1",
+   "title": "Chuyển RLS từ auth.uid() sang current_setting('app.user_id')",
+   "number": 16,
+   "swp": 8,
+   "hours": 26,
+   "who": "BE-1",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E1 Nền tảng",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** G21; ADR-006\n\n**Mô tả / Xong khi:** Mọi policy dùng hàm `app_uid()`; test RLS chạy được trên RDS thường (không Supabase).\n\n**Ước lượng:** Scope 2 × Complexity 3 → skill 8 SWP → **chốt 8 SWP / 26 giờ**\n\n**Phụ trách (giả định):** BE-1 · **Sprint:** Sprint 2\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 2",
+   "scope": 2,
+   "complexity": 3
+  },
+  {
+   "key": "1.2",
+   "parent": "E1",
+   "title": "Đăng nhập & phân quyền",
+   "number": 17,
+   "swp": 24,
+   "hours": 78,
+   "who": "BE-1",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E1 Nền tảng",
+   "status": "In Progress",
+   "body": "**Spec LAB-4:** SCR-001; ADR-006; Role_Matrix\n\nIssue cha — tổng **24 SWP / 78 giờ** từ sub-issue.\n\n**Phụ trách (giả định):** BE-1 · **Sprint:** —\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "",
+   "scope": 0,
+   "complexity": 0
+  },
+  {
+   "key": "1.2.1",
+   "parent": "1.2",
+   "title": "SSO OIDC + MFA với IdP khách, phiên & đăng xuất an toàn",
+   "number": 18,
+   "swp": 8,
+   "hours": 26,
+   "who": "BE-1",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E1 Nền tảng",
+   "status": "In Progress",
+   "body": "**Spec LAB-4:** SCR-001; IF-IDP-01; CS-01, CS-14\n\n**Mô tả / Xong khi:** Login qua IdP; next được sanitize; test 4 ca ở Other Notes SCR-001.\n\n**Ước lượng:** Scope 3 × Complexity 2 → skill 8 SWP → **chốt 8 SWP / 26 giờ**\n\n**Phụ trách (giả định):** BE-1 · **Sprint:** Sprint 1\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 1",
+   "scope": 3,
+   "complexity": 2
+  },
+  {
+   "key": "1.2.2",
+   "parent": "1.2",
+   "title": "Nhiều vai trò/1 user: bảng user_roles, 8 vai trò, requireRole()",
+   "number": 19,
+   "swp": 8,
+   "hours": 26,
+   "who": "BE-1",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E1 Nền tảng",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** G10; Role_Matrix\n\n**Mô tả / Xong khi:** Thêm 在庫管理者・営業オペレーション; ma trận quyền là nguồn duy nhất.\n\n**Ước lượng:** Scope 3 × Complexity 2 → skill 8 SWP → **chốt 8 SWP / 26 giờ**\n\n**Phụ trách (giả định):** BE-1 · **Sprint:** Sprint 2\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 2",
+   "scope": 3,
+   "complexity": 2
+  },
+  {
+   "key": "1.2.3",
+   "parent": "1.2",
+   "title": "RLS ghi theo ma trận quyền từng bảng",
+   "number": 20,
+   "swp": 8,
+   "hours": 26,
+   "who": "BE-1",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E1 Nền tảng",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** G19\n\n**Mô tả / Xong khi:** Không còn policy ghi 'mọi vai trò'; test tự động mỗi vai trò × bảng.\n\n**Ước lượng:** Scope 2 × Complexity 3 → skill 8 SWP → **chốt 8 SWP / 26 giờ**\n\n**Phụ trách (giả định):** BE-1 · **Sprint:** Sprint 2\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 2",
+   "scope": 2,
+   "complexity": 3
+  },
+  {
+   "key": "1.3",
+   "parent": "E1",
+   "title": "Khung dùng chung: idempotency, audit, file, mã chứng từ, UI chung",
+   "number": 21,
+   "swp": 22,
+   "hours": 71,
+   "who": "BE-2",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E1 Nền tảng",
+   "status": "In Progress",
+   "body": "**Spec LAB-4:** ADR-007, ADR-010; CS-05/06/15〜21\n\nIssue cha — tổng **22 SWP / 71 giờ** từ sub-issue.\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** —\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "",
+   "scope": 0,
+   "complexity": 0
+  },
+  {
+   "key": "1.3.1",
+   "parent": "1.3",
+   "title": "Idempotency chung: cột request_id/client_uuid + UNIQUE",
+   "number": 22,
+   "swp": 8,
+   "hours": 26,
+   "who": "BE-2",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E1 Nền tảng",
+   "status": "Done",
+   "body": "**Spec LAB-4:** ADR-007; G02\n\n**Mô tả / Xong khi:** Gửi lại cùng khóa → trả kết quả cũ (M_32); test song song 2 request cùng khóa.\n\n**Ước lượng:** Scope 2 × Complexity 3 → skill 8 SWP → **chốt 8 SWP / 26 giờ**\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** Sprint 1\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 1",
+   "scope": 2,
+   "complexity": 3
+  },
+  {
+   "key": "1.3.2",
+   "parent": "1.3",
+   "title": "Audit append-only + device_id, IP, đăng ký thiết bị HT",
+   "number": 23,
+   "swp": 5,
+   "hours": 16,
+   "who": "BE-2",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E1 Nền tảng",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** ADR-010; G15, G16\n\n**Mô tả / Xong khi:** audit_events có người–thiết bị–thời điểm (US-01 AC3); device do server cấp.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** Sprint 2\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 2",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "1.3.3",
+   "parent": "1.3",
+   "title": "Sequence cho mã ORD-/APT- thay max()+1",
+   "number": 24,
+   "swp": 1,
+   "hours": 3,
+   "who": "BE-1",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E1 Nền tảng",
+   "status": "Done",
+   "body": "**Spec LAB-4:** G12, G13\n\n**Mô tả / Xong khi:** Tạo đồng thời 50 đơn không trùng mã.\n\n**Ước lượng:** Scope 1 × Complexity 1 → skill 1 SWP → **chốt 1 SWP / 3 giờ**\n\n**Phụ trách (giả định):** BE-1 · **Sprint:** Sprint 1\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 1",
+   "scope": 1,
+   "complexity": 1
+  },
+  {
+   "key": "1.3.4",
+   "parent": "1.3",
+   "title": "Lưu file bằng chứng lên S3 (presigned URL) + bảng files (hash)",
+   "number": 25,
+   "swp": 5,
+   "hours": 16,
+   "who": "BE-2",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E1 Nền tảng",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** G08\n\n**Mô tả / Xong khi:** Dùng chung cho ảnh kiểm hàng, POD, đính kèm case; lưu SHA-256, người tải, thời điểm.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** Sprint 2\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 2",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "1.3.5",
+   "parent": "1.3",
+   "title": "Component UI chung CS-15〜21 (loading, empty, chống gửi trùng, lỗi mạng, xác nhận)",
+   "number": 26,
+   "swp": 3,
+   "hours": 10,
+   "who": "FE-1",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E1 Nền tảng",
+   "status": "Done",
+   "body": "**Spec LAB-4:** Common_Spec CS-15〜21\n\n**Mô tả / Xong khi:** Storybook cho 7 trạng thái; mọi màn hình dùng chung.\n\n**Ước lượng:** Scope 2 × Complexity 1 → skill 2 SWP → **chốt 3 SWP / 10 giờ**\n_PL sửa điểm:_ 7 trạng thái dùng cho cả 13 màn hình, cần Storybook + review UX; Complexity 1 là thấp.\n\n**Phụ trách (giả định):** FE-1 · **Sprint:** Sprint 1\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 1",
+   "scope": 2,
+   "complexity": 1
+  },
+  {
+   "key": "2.1",
+   "parent": "E2",
+   "title": "Bảng & API chính sách nhiệt độ theo version, chọn theo ngày hiệu lực",
+   "number": 27,
+   "swp": 5,
+   "hours": 16,
+   "who": "BE-1",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E2 Master",
+   "status": "In Review",
+   "body": "**Spec LAB-4:** BR-TEMP-01; ADR-003\n\n**Mô tả / Xong khi:** Đổi ngưỡng = thêm version, không sửa code; kiểm hàng/alarm lưu policy_version.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** BE-1 · **Sprint:** Sprint 1\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 1",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "2.2",
+   "parent": "E2",
+   "title": "Áp dụng master SKU theo effective_from (không áp ngay khi duyệt)",
+   "number": 28,
+   "swp": 8,
+   "hours": 26,
+   "who": "BE-1",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E2 Master",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** G09\n\n**Mô tả / Xong khi:** Mọi chỗ đọc SKU chọn version theo ngày nghiệp vụ JST.\n\n**Ước lượng:** Scope 2 × Complexity 3 → skill 8 SWP → **chốt 8 SWP / 26 giờ**\n\n**Phụ trách (giả định):** BE-1 · **Sprint:** Sprint 3\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 3",
+   "scope": 2,
+   "complexity": 3
+  },
+  {
+   "key": "3.1",
+   "parent": "E3",
+   "title": "API kiểm hàng INB-4 trong 1 transaction (kiểm hàng → lô → sự kiện)",
+   "number": 29,
+   "swp": 8,
+   "hours": 26,
+   "who": "BE-2",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E3 Kiểm hàng",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-202; G20; BR-INB\n\n**Mô tả / Xong khi:** Function DB; lỗi giữa chừng không để dữ liệu nửa vời; request_id.\n\n**Ước lượng:** Scope 2 × Complexity 3 → skill 8 SWP → **chốt 8 SWP / 26 giờ**\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** Sprint 2\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 2",
+   "scope": 2,
+   "complexity": 3
+  },
+  {
+   "key": "3.2",
+   "parent": "E3",
+   "title": "Quy tắc P0 + truy xuất gạo/bò (BR-INB-01〜05)",
+   "number": 30,
+   "swp": 3,
+   "hours": 10,
+   "who": "BE-2",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E3 Kiểm hàng",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** BR-INB-01〜05; M_28〜M_30\n\n**Mô tả / Xong khi:** Test: thiếu P0 liệt kê đủ; bò 10 số giữ số 0 đầu; hạn tiêu thụ ≤ ngày nhận bị chặn.\n\n**Ước lượng:** Scope 1 × Complexity 2 → skill 2 SWP → **chốt 3 SWP / 10 giờ**\n_PL sửa điểm:_ 5 nhóm quy tắc P0 + 2 luồng truy xuất (gạo/bò) + 3 message riêng — nhiều ca test hơn mức 2 SWP.\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** Sprint 2\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 2",
+   "scope": 1,
+   "complexity": 2
+  },
+  {
+   "key": "3.3",
+   "parent": "E3",
+   "title": "Tự cách ly khi lệch nhiệt/dải nhiệt/bao bì + tạo alarm & case",
+   "number": 31,
+   "swp": 8,
+   "hours": 26,
+   "who": "BE-2",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E3 Kiểm hàng",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** BR-INB-06; BR-TEMP-01\n\n**Mô tả / Xong khi:** Test biên 5.0/5.1℃ (冷蔵), -18.0/-17.9℃ (冷凍).\n\n**Ước lượng:** Scope 2 × Complexity 3 → skill 8 SWP → **chốt 8 SWP / 26 giờ**\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** Sprint 2\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 2",
+   "scope": 2,
+   "complexity": 3
+  },
+  {
+   "key": "3.4",
+   "parent": "E3",
+   "title": "UI HT SCR-202 (A〜E, hiển thị theo trace_lane, nút cố định đáy)",
+   "number": 32,
+   "swp": 5,
+   "hours": 16,
+   "who": "FE-1",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E3 Kiểm hàng",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-202; CS-10\n\n**Mô tả / Xong khi:** Theo wireframe SCR-202; chữ ≥20px; scanner Enter.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** FE-1 · **Sprint:** Sprint 2\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 2",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "3.5",
+   "parent": "E3",
+   "title": "Bắt buộc nhà cung cấp khi kiểm hàng không có lịch nhập",
+   "number": 33,
+   "swp": 1,
+   "hours": 3,
+   "who": "FE-1",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E3 Kiểm hàng",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** G17\n\n**Mô tả / Xong khi:** Thêm trường NCC; lots.supplier_id không NULL.\n\n**Ước lượng:** Scope 1 × Complexity 1 → skill 1 SWP → **chốt 1 SWP / 3 giờ**\n\n**Phụ trách (giả định):** FE-1 · **Sprint:** Sprint 3\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 3",
+   "scope": 1,
+   "complexity": 1
+  },
+  {
+   "key": "4.1",
+   "parent": "E4",
+   "title": "inventory_units: tồn theo lô × vị trí",
+   "number": 34,
+   "swp": 13,
+   "hours": 42,
+   "who": "BE-1",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E4 Tồn kho & duyệt",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** G01; ADR-004\n\nIssue cha — tổng **13 SWP / 42 giờ** từ sub-issue.\n\n**Phụ trách (giả định):** BE-1 · **Sprint:** —\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "",
+   "scope": 0,
+   "complexity": 0
+  },
+  {
+   "key": "4.1.1",
+   "parent": "4.1",
+   "title": "Migration bảng inventory_units + backfill từ lots",
+   "number": 35,
+   "swp": 5,
+   "hours": 16,
+   "who": "BE-1",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E4 Tồn kho & duyệt",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** G01\n\n**Mô tả / Xong khi:** Số tồn trước/sau migration khớp 100%.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** BE-1 · **Sprint:** Sprint 3\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 3",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "4.1.2",
+   "parent": "4.1",
+   "title": "Đổi API đọc/ghi tồn & allocate/ship sang inventory_units",
+   "number": 36,
+   "swp": 8,
+   "hours": 26,
+   "who": "BE-1",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E4 Tồn kho & duyệt",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** G01; ADR-005\n\n**Mô tả / Xong khi:** Di chuyển một phần lô được; không vượt tồn (constraint).\n\n**Ước lượng:** Scope 2 × Complexity 3 → skill 8 SWP → **chốt 8 SWP / 26 giờ**\n\n**Phụ trách (giả định):** BE-1 · **Sprint:** Sprint 3\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 3",
+   "scope": 2,
+   "complexity": 3
+  },
+  {
+   "key": "4.2",
+   "parent": "E4",
+   "title": "SCR-302 di chuyển tồn trên HT (UI + API INV-4)",
+   "number": 37,
+   "swp": 5,
+   "hours": 16,
+   "who": "FE-1",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E4 Tồn kho & duyệt",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-302; BR-LOC-01\n\n**Mô tả / Xong khi:** Test: dải nhiệt sai M_38, vị trí khóa M_07, gửi lại cùng request_id.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** FE-1 · **Sprint:** Sprint 3\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 3",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "4.3",
+   "parent": "E4",
+   "title": "SCR-307/308 chi tiết lô + đổi trạng thái theo state machine",
+   "number": 38,
+   "swp": 5,
+   "hours": 16,
+   "who": "FE-1",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E4 Tồn kho & duyệt",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-307_308; BR-LOT\n\n**Mô tả / Xong khi:** AVAILABLE↔QUARANTINE/HOLD; trả về AVAILABLE và SCRAPPED phải qua phê duyệt.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** FE-1 · **Sprint:** Sprint 3\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 3",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "4.4",
+   "parent": "E4",
+   "title": "Phê duyệt 2 người",
+   "number": 39,
+   "swp": 12,
+   "hours": 38,
+   "who": "BE-2",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E4 Tồn kho & duyệt",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-003; BR-APPR\n\nIssue cha — tổng **12 SWP / 38 giờ** từ sub-issue.\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** —\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "",
+   "scope": 0,
+   "complexity": 0
+  },
+  {
+   "key": "4.4.1",
+   "parent": "4.4",
+   "title": "SCR-003 danh sách + duyệt/từ chối",
+   "number": 40,
+   "swp": 2,
+   "hours": 6,
+   "who": "FE-1",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E4 Tồn kho & duyệt",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-003\n\n**Mô tả / Xong khi:** Ẩn nút với người tạo yêu cầu.\n\n**Ước lượng:** Scope 2 × Complexity 1 → skill 2 SWP → **chốt 2 SWP / 6 giờ**\n\n**Phụ trách (giả định):** FE-1 · **Sprint:** Sprint 3\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 3",
+   "scope": 2,
+   "complexity": 1
+  },
+  {
+   "key": "4.4.2",
+   "parent": "4.4",
+   "title": "Ràng buộc no_self_approval + ref_type kiểm tra tồn tại",
+   "number": 41,
+   "swp": 2,
+   "hours": 6,
+   "who": "BE-2",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E4 Tồn kho & duyệt",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** BR-APPR; G06\n\n**Mô tả / Xong khi:** API gọi thẳng tự duyệt → 403; đối tượng không tồn tại → 422.\n\n**Ước lượng:** Scope 1 × Complexity 2 → skill 2 SWP → **chốt 2 SWP / 6 giờ**\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** Sprint 3\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 3",
+   "scope": 1,
+   "complexity": 2
+  },
+  {
+   "key": "4.4.3",
+   "parent": "4.4",
+   "title": "Thực thi hành động sau duyệt trong transaction (release/scrap/SKU)",
+   "number": 42,
+   "swp": 8,
+   "hours": 26,
+   "who": "BE-2",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E4 Tồn kho & duyệt",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** BR-APPR; G20\n\n**Mô tả / Xong khi:** Duyệt và đổi trạng thái cùng commit; 409 nếu đã bị người khác duyệt.\n\n**Ước lượng:** Scope 2 × Complexity 3 → skill 8 SWP → **chốt 8 SWP / 26 giờ**\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** Sprint 3\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 3",
+   "scope": 2,
+   "complexity": 3
+  },
+  {
+   "key": "5.1",
+   "parent": "E5",
+   "title": "Rule engine phân bổ 6 bước (lib/rules/allocation)",
+   "number": 43,
+   "swp": 10,
+   "hours": 32,
+   "who": "BE-3",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E5 Phân bổ",
+   "status": "In Progress",
+   "body": "**Spec LAB-4:** BR-ALLOC\n\n**Mô tả / Xong khi:** Mỗi bước loại trừ là 1 sub-issue vì có biến số và test riêng.\n\nIssue cha — tổng **10 SWP / 32 giờ** từ sub-issue.\n\n**Phụ trách (giả định):** BE-3 · **Sprint:** —\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "",
+   "scope": 0,
+   "complexity": 0
+  },
+  {
+   "key": "5.1.1",
+   "parent": "5.1",
+   "title": "Bước ①〜③: hạn tiêu thụ, dải nhiệt, cách ly/giữ",
+   "number": 44,
+   "swp": 2,
+   "hours": 6,
+   "who": "BE-3",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E5 Phân bổ",
+   "status": "Done",
+   "body": "**Spec LAB-4:** BR-ALLOC ①〜③\n\n**Mô tả / Xong khi:** Test mỗi bước có ca loại và ca giữ.\n\n**Ước lượng:** Scope 1 × Complexity 2 → skill 2 SWP → **chốt 2 SWP / 6 giờ**\n\n**Phụ trách (giả định):** BE-3 · **Sprint:** Sprint 1\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 1",
+   "scope": 1,
+   "complexity": 2
+  },
+  {
+   "key": "5.1.2",
+   "parent": "5.1",
+   "title": "Bước ④: hạn giao 1/3・1/2・LABEL_DATE_ONLY theo hợp đồng",
+   "number": 45,
+   "swp": 3,
+   "hours": 10,
+   "who": "BE-3",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E5 Phân bổ",
+   "status": "Done",
+   "body": "**Spec LAB-4:** BR-ALLOC ④\n\n**Mô tả / Xong khi:** NULL → REVIEW, không mặc định 1/3; test công thức ngày.\n\n**Ước lượng:** Scope 1 × Complexity 3 → skill 3 SWP → **chốt 3 SWP / 10 giờ**\n\n**Phụ trách (giả định):** BE-3 · **Sprint:** Sprint 1\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 1",
+   "scope": 1,
+   "complexity": 3
+  },
+  {
+   "key": "5.1.3",
+   "parent": "5.1",
+   "title": "Bước ⑤: 日付逆転 so với lần nhận gần nhất của đúng khách × SKU",
+   "number": 46,
+   "swp": 3,
+   "hours": 10,
+   "who": "BE-3",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E5 Phân bổ",
+   "status": "In Review",
+   "body": "**Spec LAB-4:** BR-ALLOC ⑤\n\n**Mô tả / Xong khi:** Không có lịch sử → bỏ qua; test 01-17 < 01-19 bị loại.\n\n**Ước lượng:** Scope 1 × Complexity 3 → skill 3 SWP → **chốt 3 SWP / 10 giờ**\n\n**Phụ trách (giả định):** BE-3 · **Sprint:** Sprint 1\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 1",
+   "scope": 1,
+   "complexity": 3
+  },
+  {
+   "key": "5.1.4",
+   "parent": "5.1",
+   "title": "Bước ⑥: FEFO/FIFO + chia nhiều lô",
+   "number": 47,
+   "swp": 2,
+   "hours": 6,
+   "who": "BE-3",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E5 Phân bổ",
+   "status": "Done",
+   "body": "**Spec LAB-4:** BR-ALLOC ⑥\n\n**Mô tả / Xong khi:** Ưu tiên hạn gần; tách lô khi không đủ.\n\n**Ước lượng:** Scope 1 × Complexity 2 → skill 2 SWP → **chốt 2 SWP / 6 giờ**\n\n**Phụ trách (giả định):** BE-3 · **Sprint:** Sprint 1\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 1",
+   "scope": 1,
+   "complexity": 2
+  },
+  {
+   "key": "5.2",
+   "parent": "E5",
+   "title": "allocate_line() nguyên tử + test đồng thời",
+   "number": 48,
+   "swp": 8,
+   "hours": 26,
+   "who": "BE-3",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E5 Phân bổ",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** ADR-005\n\n**Mô tả / Xong khi:** 2 người phân bổ cùng tồn → tổng không vượt; khóa hàng FOR UPDATE.\n\n**Ước lượng:** Scope 2 × Complexity 3 → skill 8 SWP → **chốt 8 SWP / 26 giờ**\n\n**Phụ trách (giả định):** BE-3 · **Sprint:** Sprint 2\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 2",
+   "scope": 2,
+   "complexity": 3
+  },
+  {
+   "key": "5.3",
+   "parent": "E5",
+   "title": "Lưu bằng chứng phán định + lịch sử (allocation_decisions)",
+   "number": 49,
+   "swp": 2,
+   "hours": 6,
+   "who": "BE-3",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E5 Phân bổ",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** US-10\n\n**Mô tả / Xong khi:** Không ghi đè; kèm rule_versions.\n\n**Ước lượng:** Scope 2 × Complexity 1 → skill 2 SWP → **chốt 2 SWP / 6 giờ**\n\n**Phụ trách (giả định):** BE-3 · **Sprint:** Sprint 2\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 2",
+   "scope": 2,
+   "complexity": 1
+  },
+  {
+   "key": "5.4",
+   "parent": "E5",
+   "title": "UI SCR-403 A/B (bảng phán định 6 cột, lịch sử)",
+   "number": 50,
+   "swp": 5,
+   "hours": 16,
+   "who": "FE-1",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E5 Phân bổ",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-403\n\n**Mô tả / Xong khi:** Theo wireframe; sắp xếp SELECTED→CANDIDATE→EXCLUDED.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** FE-1 · **Sprint:** Sprint 2\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 2",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "5.5",
+   "parent": "E5",
+   "title": "SCR-404 hàng đợi REVIEW + xác nhận quy tắc hạn giao (audit)",
+   "number": 51,
+   "swp": 5,
+   "hours": 16,
+   "who": "FE-1",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E5 Phân bổ",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-404\n\n**Mô tả / Xong khi:** Xác nhận có hộp thoại CS-20; audit trước/sau/lý do.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** FE-1 · **Sprint:** Sprint 3\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 3",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "6.1",
+   "parent": "E6",
+   "title": "Đối chiếu scan picking (ORD-5) + UI phần C",
+   "number": 52,
+   "swp": 5,
+   "hours": 16,
+   "who": "FE-1",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E6 Picking & xuất",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-403 C; BR-SHIP-01〜04\n\n**Mô tả / Xong khi:** Sai lô → M_48, trạng thái giữ ALLOCATED.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** FE-1 · **Sprint:** Sprint 4\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 4",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "6.2",
+   "parent": "E6",
+   "title": "Kiểm tra trước xuất + ship_order() (ORD-6) + UI phần D",
+   "number": 53,
+   "swp": 8,
+   "hours": 26,
+   "who": "BE-2",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E6 Picking & xuất",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-403 D; BR-SHIP-05/06\n\n**Mô tả / Xong khi:** Ngoài ngưỡng → M_47 + alarm PRESHIP; trừ tồn trong DB.\n\n**Ước lượng:** Scope 2 × Complexity 3 → skill 8 SWP → **chốt 8 SWP / 26 giờ**\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** Sprint 4\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 4",
+   "scope": 2,
+   "complexity": 3
+  },
+  {
+   "key": "7.1",
+   "parent": "E7",
+   "title": "Lịch trình tài xế SCR-601 (chỉ tuyến đã publish)",
+   "number": 54,
+   "swp": 2,
+   "hours": 6,
+   "who": "FE-1",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E7 POD",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-602_603 B; BR-HOS publish\n\n**Mô tả / Xong khi:** Tài xế chỉ thấy tuyến của mình (RLS).\n\n**Ước lượng:** Scope 2 × Complexity 1 → skill 2 SWP → **chốt 2 SWP / 6 giờ**\n\n**Phụ trách (giả định):** FE-1 · **Sprint:** Sprint 4\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 4",
+   "scope": 2,
+   "complexity": 1
+  },
+  {
+   "key": "7.2",
+   "parent": "E7",
+   "title": "POD theo điều kiện hợp đồng + pod_requirements có version",
+   "number": 55,
+   "swp": 5,
+   "hours": 16,
+   "who": "BE-2",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E7 POD",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** BR-POD-01/02; G07, G14\n\n**Mô tả / Xong khi:** Thiếu bằng chứng → M_44 liệt kê đủ; delivery_history có pod_id.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** Sprint 4\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 4",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "7.3",
+   "parent": "E7",
+   "title": "PWA offline",
+   "number": 56,
+   "swp": 16,
+   "hours": 52,
+   "who": "FE-1",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E7 POD",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** ADR-008; BR-POD-03/04\n\nIssue cha — tổng **16 SWP / 52 giờ** từ sub-issue.\n\n**Phụ trách (giả định):** FE-1 · **Sprint:** —\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "",
+   "scope": 0,
+   "complexity": 0
+  },
+  {
+   "key": "7.3.1",
+   "parent": "7.3",
+   "title": "Hàng đợi IndexedDB mã hóa, hạn 8 giờ, hiển thị thời gian còn lại",
+   "number": 57,
+   "swp": 8,
+   "hours": 26,
+   "who": "FE-1",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E7 POD",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** ADR-008; SCR-603\n\n**Mô tả / Xong khi:** Quá 8h → M_45, không mất dữ liệu.\n\n**Ước lượng:** Scope 2 × Complexity 3 → skill 8 SWP → **chốt 8 SWP / 26 giờ**\n\n**Phụ trách (giả định):** FE-1 · **Sprint:** Sprint 4\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 4",
+   "scope": 2,
+   "complexity": 3
+  },
+  {
+   "key": "7.3.2",
+   "parent": "7.3",
+   "title": "Đồng bộ lại idempotent (client_uuid) + xử lý xung đột",
+   "number": 58,
+   "swp": 8,
+   "hours": 26,
+   "who": "FE-1",
+   "kind": "Sub-issue",
+   "constraint": "—",
+   "epic_name": "E7 POD",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** ADR-007/008\n\n**Mô tả / Xong khi:** Đồng bộ 2 lần → 1 bản ghi.\n\n**Ước lượng:** Scope 2 × Complexity 3 → skill 8 SWP → **chốt 8 SWP / 26 giờ**\n\n**Phụ trách (giả định):** FE-1 · **Sprint:** Sprint 4\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task"
+   ],
+   "sprint_name": "Sprint 4",
+   "scope": 2,
+   "complexity": 3
+  },
+  {
+   "key": "7.4",
+   "parent": "E7",
+   "title": "Chụp ảnh / ký nhận POD lưu S3",
+   "number": 59,
+   "swp": 5,
+   "hours": 16,
+   "who": "FE-1",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E7 POD",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** G08; BR-POD\n\n**Mô tả / Xong khi:** Dùng 1.3.4; hash ảnh.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** FE-1 · **Sprint:** Sprint 5\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 5",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "8.1",
+   "parent": "E8",
+   "title": "★ Tham số giờ lái có version (driver_rule_versions) + đối chiếu văn bản luật",
+   "number": 60,
+   "swp": 4,
+   "hours": 12,
+   "who": "BE-1",
+   "kind": "Issue",
+   "constraint": "★ Giờ lái 2024",
+   "epic_name": "E8 ★ Giờ lái 2024",
+   "status": "Done",
+   "body": "**Spec LAB-4:** ADR-003/009; BR-HOS tham số\n\n**Mô tả / Xong khi:** Tách riêng vì mỗi quy tắc 2024 có điều kiện, ngoại lệ và dữ liệu đầu vào khác nhau.\n\nIssue cha — tổng **4 SWP / 12 giờ** từ sub-issue.\n\n**Phụ trách (giả định):** BE-1 · **Sprint:** —\n\n★ Chịu ràng buộc giới hạn giờ lái xe tải 2024 (改善基準告示) — xem `task-breakdown.md` §3.\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story",
+    "★ giờ-lái-2024"
+   ],
+   "sprint_name": "",
+   "scope": 0,
+   "complexity": 0
+  },
+  {
+   "key": "8.1.1",
+   "parent": "8.1",
+   "title": "★ Bảng driver_rule_versions v1 (đủ tham số 2024) + seed",
+   "number": 61,
+   "swp": 2,
+   "hours": 6,
+   "who": "BE-1",
+   "kind": "Sub-issue",
+   "constraint": "★ Giờ lái 2024",
+   "epic_name": "E8 ★ Giờ lái 2024",
+   "status": "Done",
+   "body": "**Spec LAB-4:** BR-HOS\n\n**Mô tả / Xong khi:** Có cả 14h/tuần, 10 phút, 284h/310h, số tháng; route lưu rule_version khi publish.\n\n**Ước lượng:** Scope 1 × Complexity 2 → skill 2 SWP → **chốt 2 SWP / 6 giờ**\n\n**Phụ trách (giả định):** BE-1 · **Sprint:** Sprint 1\n\n★ Chịu ràng buộc giới hạn giờ lái xe tải 2024 (改善基準告示) — xem `task-breakdown.md` §3.\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task",
+    "★ giờ-lái-2024"
+   ],
+   "sprint_name": "Sprint 1",
+   "scope": 1,
+   "complexity": 2
+  },
+  {
+   "key": "8.1.2",
+   "parent": "8.1",
+   "title": "★ Đối chiếu tham số với văn bản 改善基準告示 2024, BrSE + khách xác nhận",
+   "number": 62,
+   "swp": 2,
+   "hours": 6,
+   "who": "BrSE",
+   "kind": "Sub-issue",
+   "constraint": "★ Giờ lái 2024",
+   "epic_name": "E8 ★ Giờ lái 2024",
+   "status": "Done",
+   "body": "**Spec LAB-4:** OPS-LAW-01; R-17\n\n**Mô tả / Xong khi:** Biên bản đối chiếu từng dòng; phát hiện 3 quy tắc thiếu trong LAB-4 (xem PREMISE S-01〜S-04).\n\n**Ước lượng:** Scope 1 × Complexity 2 → skill 2 SWP → **chốt 2 SWP / 6 giờ**\n\n**Phụ trách (giả định):** BrSE · **Sprint:** Sprint 1\n\n★ Chịu ràng buộc giới hạn giờ lái xe tải 2024 (改善基準告示) — xem `task-breakdown.md` §3.\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task",
+    "★ giờ-lái-2024"
+   ],
+   "sprint_name": "Sprint 1",
+   "scope": 1,
+   "complexity": 2
+  },
+  {
+   "key": "8.2",
+   "parent": "E8",
+   "title": "★ Engine kiểm tra giờ lái (lib/rules/hos) — mỗi quy tắc 1 sub-issue",
+   "number": 63,
+   "swp": 47,
+   "hours": 152,
+   "who": "BE-1",
+   "kind": "Issue",
+   "constraint": "★ Giờ lái 2024",
+   "epic_name": "E8 ★ Giờ lái 2024",
+   "status": "In Progress",
+   "body": "**Spec LAB-4:** BR-HOS; G04\n\n**Mô tả / Xong khi:** Không gộp: mỗi quy tắc khác khung thời gian (phút/ngày/2 ngày/2 tuần/tháng/năm).\n\nIssue cha — tổng **47 SWP / 152 giờ** từ sub-issue.\n\n**Phụ trách (giả định):** BE-1 · **Sprint:** —\n\n★ Chịu ràng buộc giới hạn giờ lái xe tải 2024 (改善基準告示) — xem `task-breakdown.md` §3.\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story",
+    "★ giờ-lái-2024"
+   ],
+   "sprint_name": "",
+   "scope": 0,
+   "complexity": 0
+  },
+  {
+   "key": "8.2.1",
+   "parent": "8.2",
+   "title": "★ Phân loại đoạn DRIVE / WORK(荷役・荷待ち) / BREAK — 荷役 không tính nghỉ",
+   "number": 64,
+   "swp": 2,
+   "hours": 6,
+   "who": "BE-1",
+   "kind": "Sub-issue",
+   "constraint": "★ Giờ lái 2024",
+   "epic_name": "E8 ★ Giờ lái 2024",
+   "status": "Done",
+   "body": "**Spec LAB-4:** BR-HOS thuật toán\n\n**Mô tả / Xong khi:** Test R-002: 150'+荷役20'+120' → vi phạm 10:50.\n\n**Ước lượng:** Scope 1 × Complexity 2 → skill 2 SWP → **chốt 2 SWP / 6 giờ**\n\n**Phụ trách (giả định):** BE-1 · **Sprint:** Sprint 1\n\n★ Chịu ràng buộc giới hạn giờ lái xe tải 2024 (改善基準告示) — xem `task-breakdown.md` §3.\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task",
+    "★ giờ-lái-2024"
+   ],
+   "sprint_name": "Sprint 1",
+   "scope": 1,
+   "complexity": 2
+  },
+  {
+   "key": "8.2.2",
+   "parent": "8.2",
+   "title": "★ Lái liên tục ≤4h; nghỉ ≥30' gộp đoạn ≥10'; ngắt <10' không quá 2 lần liên tiếp",
+   "number": 65,
+   "swp": 5,
+   "hours": 16,
+   "who": "BE-3",
+   "kind": "Sub-issue",
+   "constraint": "★ Giờ lái 2024",
+   "epic_name": "E8 ★ Giờ lái 2024",
+   "status": "Done",
+   "body": "**Spec LAB-4:** BR-HOS; PREMISE S-02\n\n**Mô tả / Xong khi:** Thêm quy tắc '10分未満の中断は3回以上連続しない' (thiếu ở LAB-4).\n\n**Ước lượng:** Scope 1 × Complexity 3 → skill 3 SWP → **chốt 5 SWP / 16 giờ**\n_PL sửa điểm:_ Thêm quy tắc 'ngắt <10' không quá 2 lần liên tiếp' phát hiện khi break → nhiều biến hơn skill thấy trong tiêu đề cũ.\n\n**Phụ trách (giả định):** BE-3 · **Sprint:** Sprint 1\n\n★ Chịu ràng buộc giới hạn giờ lái xe tải 2024 (改善基準告示) — xem `task-breakdown.md` §3.\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task",
+    "★ giờ-lái-2024"
+   ],
+   "sprint_name": "Sprint 1",
+   "scope": 1,
+   "complexity": 3
+  },
+  {
+   "key": "8.2.3",
+   "parent": "8.2",
+   "title": "★ Ràng buộc ngày 13h (tối đa 15h) + vượt 14h tối đa 2 lần/tuần",
+   "number": 66,
+   "swp": 8,
+   "hours": 26,
+   "who": "BE-3",
+   "kind": "Sub-issue",
+   "constraint": "★ Giờ lái 2024",
+   "epic_name": "E8 ★ Giờ lái 2024",
+   "status": "In Progress",
+   "body": "**Spec LAB-4:** BR-HOS; PREMISE S-01\n\n**Mô tả / Xong khi:** Cần dữ liệu 7 ngày gần nhất (work_records).\n\n**Ước lượng:** Scope 2 × Complexity 3 → skill 8 SWP → **chốt 8 SWP / 26 giờ**\n\n**Phụ trách (giả định):** BE-3 · **Sprint:** Sprint 1\n\n★ Chịu ràng buộc giới hạn giờ lái xe tải 2024 (改善基準告示) — xem `task-breakdown.md` §3.\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task",
+    "★ giờ-lái-2024"
+   ],
+   "sprint_name": "Sprint 1",
+   "scope": 2,
+   "complexity": 3
+  },
+  {
+   "key": "8.2.4",
+   "parent": "8.2",
+   "title": "★ Nghỉ giữa ca 11h cơ bản, không dưới 9h",
+   "number": 67,
+   "swp": 3,
+   "hours": 10,
+   "who": "BE-2",
+   "kind": "Sub-issue",
+   "constraint": "★ Giờ lái 2024",
+   "epic_name": "E8 ★ Giờ lái 2024",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** BR-HOS\n\n**Mô tả / Xong khi:** Đọc ca trước từ work_records thay cột tĩnh.\n\n**Ước lượng:** Scope 1 × Complexity 3 → skill 3 SWP → **chốt 3 SWP / 10 giờ**\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** Sprint 2\n\n★ Chịu ràng buộc giới hạn giờ lái xe tải 2024 (改善基準告示) — xem `task-breakdown.md` §3.\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task",
+    "★ giờ-lái-2024"
+   ],
+   "sprint_name": "Sprint 2",
+   "scope": 1,
+   "complexity": 3
+  },
+  {
+   "key": "8.2.5",
+   "parent": "8.2",
+   "title": "★ Lái trung bình 2 ngày ≤9h (xét cả cặp trước và sau ngày đích)",
+   "number": 68,
+   "swp": 8,
+   "hours": 26,
+   "who": "BE-2",
+   "kind": "Sub-issue",
+   "constraint": "★ Giờ lái 2024",
+   "epic_name": "E8 ★ Giờ lái 2024",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** BR-HOS; PREMISE S-03\n\n**Mô tả / Xong khi:** Chỉ vi phạm khi CẢ hai cặp vượt 9h (LAB-4 chỉ xét ngày trước — sai).\n\n**Ước lượng:** Scope 2 × Complexity 3 → skill 8 SWP → **chốt 8 SWP / 26 giờ**\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** Sprint 2\n\n★ Chịu ràng buộc giới hạn giờ lái xe tải 2024 (改善基準告示) — xem `task-breakdown.md` §3.\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task",
+    "★ giờ-lái-2024"
+   ],
+   "sprint_name": "Sprint 2",
+   "scope": 2,
+   "complexity": 3
+  },
+  {
+   "key": "8.2.6",
+   "parent": "8.2",
+   "title": "★ Lái trung bình 2 tuần ≤44h/tuần",
+   "number": 69,
+   "swp": 8,
+   "hours": 26,
+   "who": "BE-2",
+   "kind": "Sub-issue",
+   "constraint": "★ Giờ lái 2024",
+   "epic_name": "E8 ★ Giờ lái 2024",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** BR-HOS; G04\n\n**Mô tả / Xong khi:** Khung 2 tuần cố định từ ngày khởi tính.\n\n**Ước lượng:** Scope 2 × Complexity 3 → skill 8 SWP → **chốt 8 SWP / 26 giờ**\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** Sprint 3\n\n★ Chịu ràng buộc giới hạn giờ lái xe tải 2024 (改善基準告示) — xem `task-breakdown.md` §3.\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task",
+    "★ giờ-lái-2024"
+   ],
+   "sprint_name": "Sprint 3",
+   "scope": 2,
+   "complexity": 3
+  },
+  {
+   "key": "8.2.7",
+   "parent": "8.2",
+   "title": "★ Ràng buộc tháng 284h / năm 3,300h (+ thỏa thuận 310h/3,400h, ≤6 tháng, không quá 3 tháng liên tiếp)",
+   "number": 70,
+   "swp": 8,
+   "hours": 26,
+   "who": "BE-1",
+   "kind": "Sub-issue",
+   "constraint": "★ Giờ lái 2024",
+   "epic_name": "E8 ★ Giờ lái 2024",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** BR-HOS; G04; PREMISE S-04\n\n**Mô tả / Xong khi:** Cảnh báo sớm khi dự kiến vượt trong tháng.\n\n**Ước lượng:** Scope 2 × Complexity 3 → skill 8 SWP → **chốt 8 SWP / 26 giờ**\n\n**Phụ trách (giả định):** BE-1 · **Sprint:** Sprint 3\n\n★ Chịu ràng buộc giới hạn giờ lái xe tải 2024 (改善基準告示) — xem `task-breakdown.md` §3.\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task",
+    "★ giờ-lái-2024"
+   ],
+   "sprint_name": "Sprint 3",
+   "scope": 2,
+   "complexity": 3
+  },
+  {
+   "key": "8.2.8",
+   "parent": "8.2",
+   "title": "★ Bộ test biên giờ lái (fixture) cho toàn bộ quy tắc",
+   "number": 71,
+   "swp": 5,
+   "hours": 16,
+   "who": "QA-1",
+   "kind": "Sub-issue",
+   "constraint": "★ Giờ lái 2024",
+   "epic_name": "E8 ★ Giờ lái 2024",
+   "status": "In Progress",
+   "body": "**Spec LAB-4:** BR-HOS; test SCR-701\n\n**Mô tả / Xong khi:** ≥40 ca biên, chạy trong CI; mỗi quy tắc có ca đúng biên / vượt 1 phút.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** QA-1 · **Sprint:** Sprint 1\n\n★ Chịu ràng buộc giới hạn giờ lái xe tải 2024 (改善基準告示) — xem `task-breakdown.md` §3.\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task",
+    "★ giờ-lái-2024"
+   ],
+   "sprint_name": "Sprint 1",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "8.3",
+   "parent": "E8",
+   "title": "★ Giờ làm thực tế (work_records)",
+   "number": 72,
+   "swp": 13,
+   "hours": 42,
+   "who": "BE-2",
+   "kind": "Issue",
+   "constraint": "★ Giờ lái 2024",
+   "epic_name": "E8 ★ Giờ lái 2024",
+   "status": "Blocked",
+   "body": "**Spec LAB-4:** G03; IF-TACHO-01\n\nIssue cha — tổng **13 SWP / 42 giờ** từ sub-issue.\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** —\n\n★ Chịu ràng buộc giới hạn giờ lái xe tải 2024 (改善基準告示) — xem `task-breakdown.md` §3.\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story",
+    "★ giờ-lái-2024",
+    "blocked"
+   ],
+   "sprint_name": "",
+   "scope": 0,
+   "complexity": 0
+  },
+  {
+   "key": "8.3.1",
+   "parent": "8.3",
+   "title": "★ Bảng work_records + import dữ liệu digital tacho",
+   "number": 73,
+   "swp": 8,
+   "hours": 26,
+   "who": "BE-1",
+   "kind": "Sub-issue",
+   "constraint": "★ Giờ lái 2024",
+   "epic_name": "E8 ★ Giờ lái 2024",
+   "status": "Blocked",
+   "body": "**Spec LAB-4:** G03; IF-TACHO-01\n\n**Mô tả / Xong khi:** Chờ khách gửi mẫu file tacho (#88).\n\n**Ước lượng:** Scope 2 × Complexity 3 → skill 8 SWP → **chốt 8 SWP / 26 giờ**\n\n**Phụ trách (giả định):** BE-1 · **Sprint:** Sprint 1\n\n★ Chịu ràng buộc giới hạn giờ lái xe tải 2024 (改善基準告示) — xem `task-breakdown.md` §3.\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task",
+    "★ giờ-lái-2024",
+    "blocked"
+   ],
+   "sprint_name": "Sprint 1",
+   "scope": 2,
+   "complexity": 3
+  },
+  {
+   "key": "8.3.2",
+   "parent": "8.3",
+   "title": "★ Nhập/sửa giờ làm thủ công có lý do + audit",
+   "number": 74,
+   "swp": 5,
+   "hours": 16,
+   "who": "FE-1",
+   "kind": "Sub-issue",
+   "constraint": "★ Giờ lái 2024",
+   "epic_name": "E8 ★ Giờ lái 2024",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** G03; ADR-010\n\n**Mô tả / Xong khi:** Phương án dự phòng nếu tacho không xuất được.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** FE-1 · **Sprint:** Sprint 2\n\n★ Chịu ràng buộc giới hạn giờ lái xe tải 2024 (改善基準告示) — xem `task-breakdown.md` §3.\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task",
+    "★ giờ-lái-2024"
+   ],
+   "sprint_name": "Sprint 2",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "8.4",
+   "parent": "E8",
+   "title": "★ Màn hình lập tuyến",
+   "number": 75,
+   "swp": 18,
+   "hours": 58,
+   "who": "FE-1",
+   "kind": "Issue",
+   "constraint": "★ Giờ lái 2024",
+   "epic_name": "E8 ★ Giờ lái 2024",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-701, SCR-702_703\n\nIssue cha — tổng **18 SWP / 58 giờ** từ sub-issue.\n\n**Phụ trách (giả định):** FE-1 · **Sprint:** —\n\n★ Chịu ràng buộc giới hạn giờ lái xe tải 2024 (改善基準告示) — xem `task-breakdown.md` §3.\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story",
+    "★ giờ-lái-2024"
+   ],
+   "sprint_name": "",
+   "scope": 0,
+   "complexity": 0
+  },
+  {
+   "key": "8.4.1",
+   "parent": "8.4",
+   "title": "★ SCR-701 bảng timeline tuyến + tô vùng vi phạm",
+   "number": 76,
+   "swp": 8,
+   "hours": 26,
+   "who": "FE-1",
+   "kind": "Sub-issue",
+   "constraint": "★ Giờ lái 2024",
+   "epic_name": "E8 ★ Giờ lái 2024",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-701\n\n**Mô tả / Xong khi:** Trục 05:00〜21:00; tooltip đoạn.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 8 SWP / 26 giờ**\n_PL sửa điểm:_ Timeline vẽ đoạn + chồng vùng vi phạm + tooltip: phần UI phức tạp nhất dự án, không phải bảng thường.\n\n**Phụ trách (giả định):** FE-1 · **Sprint:** Sprint 2\n\n★ Chịu ràng buộc giới hạn giờ lái xe tải 2024 (改善基準告示) — xem `task-breakdown.md` §3.\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task",
+    "★ giờ-lái-2024"
+   ],
+   "sprint_name": "Sprint 2",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "8.4.2",
+   "parent": "8.4",
+   "title": "★ SCR-702 chi tiết vi phạm + chèn nghỉ / dời giờ + kiểm tra lại",
+   "number": 77,
+   "swp": 5,
+   "hours": 16,
+   "who": "FE-1",
+   "kind": "Sub-issue",
+   "constraint": "★ Giờ lái 2024",
+   "epic_name": "E8 ★ Giờ lái 2024",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-702_703 A〜C\n\n**Mô tả / Xong khi:** Chèn nghỉ 30' làm hết vi phạm → publish được.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** FE-1 · **Sprint:** Sprint 3\n\n★ Chịu ràng buộc giới hạn giờ lái xe tải 2024 (改善基準告示) — xem `task-breakdown.md` §3.\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task",
+    "★ giờ-lái-2024"
+   ],
+   "sprint_name": "Sprint 3",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "8.4.3",
+   "parent": "8.4",
+   "title": "★ SCR-703 publish có version, khóa khi vi phạm, lý do khi publish lại",
+   "number": 78,
+   "swp": 5,
+   "hours": 16,
+   "who": "BE-1",
+   "kind": "Sub-issue",
+   "constraint": "★ Giờ lái 2024",
+   "epic_name": "E8 ★ Giờ lái 2024",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-702_703 C/D; US-15 AC2\n\n**Mô tả / Xong khi:** Kết quả đã publish không bị viết lại khi đổi quy tắc.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** BE-1 · **Sprint:** Sprint 3\n\n★ Chịu ràng buộc giới hạn giờ lái xe tải 2024 (改善基準告示) — xem `task-breakdown.md` §3.\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "task",
+    "★ giờ-lái-2024"
+   ],
+   "sprint_name": "Sprint 3",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "9.1",
+   "parent": "E9",
+   "title": "Import CSV logger + SHA-256 chống nhập trùng (TMP-1)",
+   "number": 79,
+   "swp": 5,
+   "hours": 16,
+   "who": "BE-2",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E9 Nhiệt độ",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-801; BR-TEMP-05\n\n**Mô tả / Xong khi:** Nhập lại cùng file → M_42.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** Sprint 3\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 3",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "9.2",
+   "parent": "E9",
+   "title": "Gom alarm + so ngưỡng theo version chính sách",
+   "number": 80,
+   "swp": 3,
+   "hours": 10,
+   "who": "BE-2",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E9 Nhiệt độ",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** BR-TEMP-02\n\n**Mô tả / Xong khi:** 3 dòng liên tiếp ngoài ngưỡng → 1 alarm (đỉnh, thời lượng).\n\n**Ước lượng:** Scope 1 × Complexity 3 → skill 3 SWP → **chốt 3 SWP / 10 giờ**\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** Sprint 3\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 3",
+   "scope": 1,
+   "complexity": 3
+  },
+  {
+   "key": "9.3",
+   "parent": "E9",
+   "title": "SCR-802 hàng đợi alarm + SLA 15 phút",
+   "number": 81,
+   "swp": 5,
+   "hours": 16,
+   "who": "FE-1",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E9 Nhiệt độ",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-802; BR-TEMP-03\n\n**Mô tả / Xong khi:** Đếm vi phạm SLA; tự cập nhật 60s.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** FE-1 · **Sprint:** Sprint 5\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 5",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "9.4",
+   "parent": "E9",
+   "title": "SCR-803 case sai lệch + cách ly lô bị ảnh hưởng + đóng case",
+   "number": 82,
+   "swp": 8,
+   "hours": 26,
+   "who": "BE-2",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E9 Nhiệt độ",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-803; BR-TEMP-04\n\n**Mô tả / Xong khi:** Đóng case thiếu căn cứ → M_46.\n\n**Ước lượng:** Scope 2 × Complexity 3 → skill 8 SWP → **chốt 8 SWP / 26 giờ**\n\n**Phụ trách (giả định):** BE-2 · **Sprint:** Sprint 5\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 5",
+   "scope": 2,
+   "complexity": 3
+  },
+  {
+   "key": "9.5",
+   "parent": "E9",
+   "title": "Gán thiết bị ↔ vị trí có hiệu lực (device_assignments)",
+   "number": 83,
+   "swp": 5,
+   "hours": 16,
+   "who": "BE-1",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E9 Nhiệt độ",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** G05\n\n**Mô tả / Xong khi:** Dời logger không làm sai danh sách lô bị ảnh hưởng.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** BE-1 · **Sprint:** Sprint 4\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 4",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "10.1",
+   "parent": "E10",
+   "title": "Index theo database-design §6 + test tải 80 user (p95 đọc ≤2s, ghi ≤3s)",
+   "number": 84,
+   "swp": 5,
+   "hours": 16,
+   "who": "QA-1",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E10 Kiểm thử",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** NFR-PERF-01; G22\n\n**Mô tả / Xong khi:** Báo cáo k6; dữ liệu giả 3 năm.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** QA-1 · **Sprint:** Sprint 5\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 5",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "10.2",
+   "parent": "E10",
+   "title": "E2E kịch bản chính (nhập → phân bổ → xuất → POD; nhiệt độ; tuyến)",
+   "number": 85,
+   "swp": 8,
+   "hours": 26,
+   "who": "QA-1",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E10 Kiểm thử",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** 07_traceability\n\n**Mô tả / Xong khi:** Playwright chạy trong CI staging.\n\n**Ước lượng:** Scope 3 × Complexity 2 → skill 8 SWP → **chốt 8 SWP / 26 giờ**\n\n**Phụ trách (giả định):** QA-1 · **Sprint:** Sprint 5\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 5",
+   "scope": 3,
+   "complexity": 2
+  },
+  {
+   "key": "10.3",
+   "parent": "E10",
+   "title": "Kiểm tra quyền & RLS theo Role_Matrix (8 vai trò × màn hình/API)",
+   "number": 86,
+   "swp": 5,
+   "hours": 16,
+   "who": "QA-1",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E10 Kiểm thử",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** Role_Matrix; G19\n\n**Mô tả / Xong khi:** Ma trận test tự động; 0 lỗi lộ quyền.\n\n**Ước lượng:** Scope 2 × Complexity 2 → skill 5 SWP → **chốt 5 SWP / 16 giờ**\n\n**Phụ trách (giả định):** QA-1 · **Sprint:** Sprint 4\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story"
+   ],
+   "sprint_name": "Sprint 4",
+   "scope": 2,
+   "complexity": 2
+  },
+  {
+   "key": "11.1",
+   "parent": "E11",
+   "title": "Làm rõ: ngưỡng 常温 / 冷凍 chính thức (QA-L4-01)",
+   "number": 87,
+   "swp": 1,
+   "hours": 3,
+   "who": "BrSE",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E11 Làm rõ",
+   "status": "In Progress",
+   "body": "**Spec LAB-4:** PREMISE LAB-4 QA-L4-01\n\n**Mô tả / Xong khi:** Đã gửi câu hỏi ngày 2026-12-03; chờ khách trả lời.\n\n**Ước lượng:** Scope 1 × Complexity 1 → skill 1 SWP → **chốt 1 SWP / 3 giờ**\n\n**Phụ trách (giả định):** BrSE · **Sprint:** Sprint 1\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story",
+    "clarification"
+   ],
+   "sprint_name": "Sprint 1",
+   "scope": 1,
+   "complexity": 1
+  },
+  {
+   "key": "11.2",
+   "parent": "E11",
+   "title": "Làm rõ: định dạng xuất dữ liệu digital tacho (QA-L4-04)",
+   "number": 88,
+   "swp": 1,
+   "hours": 3,
+   "who": "BrSE",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E11 Làm rõ",
+   "status": "In Progress",
+   "body": "**Spec LAB-4:** QA-L4-04; IF-TACHO-01\n\n**Mô tả / Xong khi:** Chặn #73.\n\n**Ước lượng:** Scope 1 × Complexity 1 → skill 1 SWP → **chốt 1 SWP / 3 giờ**\n\n**Phụ trách (giả định):** BrSE · **Sprint:** Sprint 1\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story",
+    "clarification"
+   ],
+   "sprint_name": "Sprint 1",
+   "scope": 1,
+   "complexity": 1
+  },
+  {
+   "key": "11.3",
+   "parent": "E11",
+   "title": "Làm rõ: có thỏa thuận lao động (労使協定) cho phép 310h/3,400h không",
+   "number": 89,
+   "swp": 1,
+   "hours": 3,
+   "who": "BrSE",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E11 Làm rõ",
+   "status": "Done",
+   "body": "**Spec LAB-4:** BR-HOS; PREMISE S-04\n\n**Mô tả / Xong khi:** Khách trả lời: có, áp dụng từ 4/2027 → tham số v1 dùng 284h/3,300h, v2 dùng 310h/3,400h.\n\n**Ước lượng:** Scope 1 × Complexity 1 → skill 1 SWP → **chốt 1 SWP / 3 giờ**\n\n**Phụ trách (giả định):** BrSE · **Sprint:** Sprint 1\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story",
+    "clarification"
+   ],
+   "sprint_name": "Sprint 1",
+   "scope": 1,
+   "complexity": 1
+  },
+  {
+   "key": "11.4",
+   "parent": "E11",
+   "title": "Làm rõ: xử lý 予期し得ない事象 (loại trừ khỏi giờ ràng buộc) — SCR-704 chưa có detail design",
+   "number": 90,
+   "swp": 2,
+   "hours": 6,
+   "who": "BrSE",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E11 Làm rõ",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** SCR-704; BR-HOS\n\n**Mô tả / Xong khi:** Cần detail design trước khi tách task.\n\n**Ước lượng:** Scope 1 × Complexity 2 → skill 2 SWP → **chốt 2 SWP / 6 giờ**\n\n**Phụ trách (giả định):** BrSE · **Sprint:** Sprint 2\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story",
+    "clarification"
+   ],
+   "sprint_name": "Sprint 2",
+   "scope": 1,
+   "complexity": 2
+  },
+  {
+   "key": "11.5",
+   "parent": "E11",
+   "title": "Làm rõ: quy trình dự phòng khi hàng đợi POD quá 8 giờ",
+   "number": 91,
+   "swp": 1,
+   "hours": 3,
+   "who": "BrSE",
+   "kind": "Issue",
+   "constraint": "—",
+   "epic_name": "E11 Làm rõ",
+   "status": "Todo",
+   "body": "**Spec LAB-4:** ADR-008; M_45\n\n**Mô tả / Xong khi:** Phiếu giấy? gọi điện? — ảnh hưởng #57.\n\n**Ước lượng:** Scope 1 × Complexity 1 → skill 1 SWP → **chốt 1 SWP / 3 giờ**\n\n**Phụ trách (giả định):** BrSE · **Sprint:** Sprint 2\n\n---\nDefinition of Done: code + unit test pass trong CI · review 1 người · cập nhật spec nếu đổi hành vi · chạy được trên staging.",
+   "labels": [
+    "story",
+    "clarification"
+   ],
+   "sprint_name": "Sprint 2",
+   "scope": 1,
+   "complexity": 1
+  }
+ ]
+}
