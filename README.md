@@ -18,7 +18,7 @@
 | GitHub Project | https://github.com/users/ngahtt-1475/projects/1 |
 | Báo cáo HTML của skill chấm SWP | [reports/swp-report.html](reports/swp-report.html) · xem trực tiếp: https://htmlpreview.github.io/?https://github.com/ngahtt-1475/aidd-lab5-coldchain/blob/main/reports/swp-report.html |
 
-Kiểm tra truy cập công khai: đã mở thử repo, Project và báo cáo HTML bằng **cửa sổ ẩn danh** (không đăng nhập) ngày ____ — mở được.
+Kiểm tra truy cập công khai: đã mở thử repo, Project và báo cáo HTML bằng **cửa sổ ẩn danh** (không đăng nhập) ngày 2026-12-12 — mở được.
 
 ## 3. Cấu trúc repo
 | File / thư mục | Nội dung |
