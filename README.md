@@ -14,9 +14,9 @@
 ## 2. Link
 | | Link |
 |---|---|
-| Repo | {{REPO_URL}} |
-| GitHub Project | {{PROJECT_URL}} |
-| Báo cáo HTML của skill chấm SWP | [reports/swp-report.html](reports/swp-report.html) · xem trực tiếp: https://htmlpreview.github.io/?{{REPO_URL}}/blob/main/reports/swp-report.html |
+| Repo | https://github.com/ngahtt-1475/aidd-lab5-coldchain |
+| GitHub Project | https://github.com/users/ngahtt-1475/projects/1 |
+| Báo cáo HTML của skill chấm SWP | [reports/swp-report.html](reports/swp-report.html) · xem trực tiếp: https://htmlpreview.github.io/?https://github.com/ngahtt-1475/aidd-lab5-coldchain/blob/main/reports/swp-report.html |
 
 Kiểm tra truy cập công khai: đã mở thử repo, Project và báo cáo HTML bằng **cửa sổ ẩn danh** (không đăng nhập) ngày ____ — mở được.
 

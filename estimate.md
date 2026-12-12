@@ -1,6 +1,6 @@
 # Estimate — SWP & giờ
 
-**Báo cáo HTML của skill:** [reports/swp-report.html](reports/swp-report.html) (xem trực tiếp: https://htmlpreview.github.io/?{{REPO_URL}}/blob/main/reports/swp-report.html) · skill: [skills/swp-scorer](skills/swp-scorer/SKILL.md)
+**Báo cáo HTML của skill:** [reports/swp-report.html](reports/swp-report.html) (xem trực tiếp: https://htmlpreview.github.io/?https://github.com/ngahtt-1475/aidd-lab5-coldchain/blob/main/reports/swp-report.html) · skill: [skills/swp-scorer](skills/swp-scorer/SKILL.md)
 
 ## 1. Issue mẫu skill chọn để kiểm
 Skill chọn mẫu theo 3 điều kiện: SWP ≥ 8 · thuộc ★ giờ lái 2024 · nghi chấm thấp (Scope hoặc Complexity = 1 nhưng tiêu đề có từ khóa rủi ro). Kết quả: **33 / 69 issue lá** vào mẫu; PL **sửa 4**, giữ 29 (lý do giữ ghi cho từng issue).

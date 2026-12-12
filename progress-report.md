@@ -1,6 +1,6 @@
 # Báo cáo tiến độ — Sprint 1 (giả lập)
 
-**Iteration trên Project:** `Sprint 1` · **Thời gian giả lập:** 2026-11-30 (T2) → 2026-12-11 (T6), 10 ngày làm việc · **Ngày báo cáo:** 2026-12-11 · Project: {{PROJECT_URL}}
+**Iteration trên Project:** `Sprint 1` · **Thời gian giả lập:** 2026-11-30 (T2) → 2026-12-11 (T6), 10 ngày làm việc · **Ngày báo cáo:** 2026-12-11 · Project: https://github.com/users/ngahtt-1475/projects/1
 
 > **Tóm tắt (gửi khách hàng):** Sprint 1 hoàn thành **37/81 SWP (46%)**. Nền tảng hạ tầng Tokyo, cơ chế chống gửi trùng và 4 bước của engine phân bổ đã xong. Phần kiểm tra giờ lái 2024 phát hiện **4 quy tắc còn thiếu trong thiết kế** và đã bổ sung (PREMISE S-01〜S-04). Việc nhập dữ liệu giờ làm thực tế đang **chờ quý công ty gửi mẫu file digital tacho** — đây là điểm cần hỗ trợ trước 2026-12-18.
 >

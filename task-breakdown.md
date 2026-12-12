@@ -1,6 +1,6 @@
 # Task breakdown — từ detail design LAB-4 sang backlog
 
-GitHub Project: {{PROJECT_URL}} · dữ liệu đầy đủ: [tools/backlog.json](tools/backlog.json)
+GitHub Project: https://github.com/users/ngahtt-1475/projects/1 · dữ liệu đầy đủ: [tools/backlog.json](tools/backlog.json)
 
 ## 1. Nguyên tắc chia task
 **Độ hạt — chia tới đâu thì dừng**
